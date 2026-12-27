@@ -646,10 +646,17 @@ hurt heavy_beam_hurt 327 1.9
 beam heavy_beam LAS5_SCYTHE
   damage @heavy_beam_hurt
   size 0.12 300
+blast trench_blast 63
+  damage 266
+  radius 2.5 4 5
+strike burning_trench
+  stage 0 line 24 1 11 0.07 blast @trench_blast
 part heavy_laser LAS98_LASER_CANNON
+  volley V "BURN TRENCH" @burning_trench 20 5
+  burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
   named "LAS-198"
   title "Heavy Laser"
-  about "A longer, wider and stronger beam."
+  about "Press V to burn a trench of fire, 24 metres long, from where you point and away from you. Five uses, 20 seconds apart."
   beams @heavy_beam
   scale WeaponHeat.heat_per_second 2
   set WeaponHeat.starting 1
@@ -661,7 +668,7 @@ part heavy_laser_rack 0xFDE262593307CA2F
   set HellpodRack.slot1_item @heavy_laser
 call heavy_laser_call LAS98_LASER_CANNON
   title "Heavy Laser"
-  about "Nearly twice the damage of a Laser Cannon. It overheats twice as fast and has only two heat sinks."
+  about "Nearly twice the damage of a Laser Cannon. V burns a trench of fire 24 metres long, five times. It overheats twice as fast and has only two heat sinks."
   code LLRLUD
   cooldown 480
   needs LAS98_LASER_CANNON

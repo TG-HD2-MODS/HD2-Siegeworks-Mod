@@ -1,6 +1,6 @@
 # Super Heavy Gear
 
-Pre-Release Build 10
+Pre-Release Build 11
 
 Mechs, tanks, support weapons, emplacements, guns, grenades and strikes that hit harder than normal gear, and pay for it by being slow, heavy or short on ammo.
 
@@ -24,7 +24,7 @@ They stand under their own heading, SUPER HEAVY.
 | **Land Fortress** | ← → ↓ → ↓ → | 20:00 | 1 | The heaviest thing on tracks, with places for seven: the tank's four and three manned guns on its decks. The gun on its bridge fights by itself, and H fires a broadside 44 m wide where the main guns point. It hands out ammo, barely turns, and there is one for each mission. |
 | **Shoulder Tank Cannon** | ← ← → ↑ ↓ ↓ | 8:00 | any | A Recoilless Rifle that fires the Bastion's shells: V picks explosive, sabot for armor, or shrapnel for a crowd. Three shells, and half again the time to load. |
 | **Gatling Autocannon** | ← ← → ↓ ↑ → | 8:00 | any | Autocannon rounds at 380 a minute. Past half heat they explode, and at the top the barrels burst and lock for three seconds. You stand still while it fires, it holds 90, and you carry two spare belts at most. |
-| **Heavy Laser** | ← ← → ← ↑ ↓ | 8:00 | any | Nearly twice the damage of a Laser Cannon. It overheats twice as fast and has only two heat sinks. |
+| **Heavy Laser** | ← ← → ← ↑ ↓ | 8:00 | any | Nearly twice the damage of a Laser Cannon. V burns a trench of fire 24 metres long, five times. It overheats twice as fast and has only two heat sinks. |
 | **Siege Gun** | ← ↑ ← ↓ → → | 6:00 | any | A manned gun that fires 120mm shells. V switches to armor piercing at two rounds per shot. Fifteen rounds in all. |
 | **Autocannon Nest** | ← ↑ ← → ↓ ↑ | 5:00 | any | A manned autocannon with 240 rounds and thick armor. Half heat brings harder hits. Full heat vents around the gun and locks it for five seconds. |
 | **Heavy Mortar Sentry** | ← ↑ ← ↑ ↓ ↓ | 5:00 | any | 380mm shells, one every 8 seconds, twelve in all. It also fires a six-shell ring around nearby groups, three times, at least 40 seconds apart. |
