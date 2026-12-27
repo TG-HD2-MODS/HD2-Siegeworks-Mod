@@ -14,7 +14,7 @@ They stand under their own heading, SUPER HEAVY.
 |---|---|---|---|---|
 | **Bulwark Exosuit** | ← ↑ → ↓ ↓ → | 10:00 | 2 | A mech with a 155mm howitzer: high explosive, armor piercing or fire, picked with 1. T drives its stakes into the ground: then it can't walk, it sees further, the howitzer lobs siege charges faster and in a high arc, H calls a fire mission where it points, and the gun on its roof keeps the enemy away by itself. |
 | **Grasshopper Exosuit** | ← ↑ ↑ ↓ → ↑ | 10:00 | 2 | A mech that jumps. 1 and 2 turn the drum on the left and the right arm, Space fires the jets, and coming down hard crushes whatever is within 7 m. One load of ammo feeds all three guns of an arm. |
-| **Thresher Exosuit** | ← ↑ → → ← ← | 10:00 | 2 | Two eight-barrel miniguns and 4,000 rounds. Hot barrels fire burning slugs that go through more, but at the top they burst: fire all around it, and four seconds without a gun. It stands still while they fire. |
+| **Thresher Exosuit** | ← ↑ → → ← ← | 10:00 | 2 | Two eight-barrel miniguns and 2,400 rounds. Hot barrels fire burning slugs that go through more, but at the top they burst: fire all around it, and four seconds without a gun. It stands still while they fire. |
 | **Furnace Exosuit** | ← ↑ ↓ ↓ → → | 9:00 | 2 | A walking furnace. The left arm throws burning fuel, the right one melts armor with thermite lances. Neither reaches past 35 m. Past half heat the fuel burns harder, and a full boiler bursts: a ring of fire around it, and five seconds to cool. |
 | **Heavy Dropship: Bastion** | ← ← ↑ ↑ ↓ → | 12:00 | 1 | A Bastion under the belly of an armed dropship, which stays for 45 seconds and covers the landing. |
 | **Heavy Dropship: Cover** | ← ← ↑ → ↑ ↓ | 6:00 | 3 | An armed dropship without cargo. It circles the beacon for 45 seconds and fires its 30mm guns at what it sees. |
@@ -39,7 +39,7 @@ They stand under their own heading, SUPER HEAVY.
 
 | Gun or grenade | |
 |---|---|
-| **BR-150 Belt-Fed Battle Rifle** | A battle rifle with a 150-round box. T changes the ammo: ball, armor piercing, high explosive or incendiary. A special round takes the place of three. |
+| **BR-100 Belt-Fed Battle Rifle** | A battle rifle with a 100-round box. T changes the ammo: ball, armor piercing, high explosive or incendiary. A special round takes the place of three. |
 | **SG-50 Heavy Slug Cannon** | A Slugger with one huge bore. Four slow slugs and a kick like a hellpod. |
 | **SG-30 Drum-Fed Explosive Shotgun** | Three small blasts with each shot. They hurt you too when they go off close by, and you carry three spare drums. |
 | **P-50 Hand Cannon** | Four shots, each worth a magazine of a normal sidearm. Hold on tight. |
