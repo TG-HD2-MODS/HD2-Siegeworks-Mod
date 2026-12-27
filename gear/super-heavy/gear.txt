@@ -732,7 +732,7 @@ round belt_he 241
 round belt_fire 241
   damage @belt_fire_hurt
 gun belt_rifle R63CS_DILIGENCE_COUNTER_SNIPER
-  named "BR-150"
+  named "BR-100"
   title "Belt-Fed Battle Rifle"
   about "A battle rifle with a 100-round box. T changes the ammo: ball, armor piercing, high explosive or incendiary. A special round takes the place of three."
   fires @belt_ball
