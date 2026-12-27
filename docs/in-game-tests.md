@@ -44,6 +44,15 @@ The log also has a `frame rate:` line for every 15 seconds aboard, with where th
 
 Separate from the ship. Siegeworks and Super Heavy Gear only.
 
+Start here: the ways of playing, new in Siegeworks Pre-Release Build 9 and Super Heavy Gear Pre-Release Build 10. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
+
+- Bulwark: do both arms shoot from their barrels, and can you see past the mech? G digs it in (it stops, the feet stakes go down, the view goes up). Then the roof gun fires by itself, 1 loads the 155mm charge, and H calls five shells ahead.
+- Grasshopper: Space jumps, with flames only then. Coming down hard hits what is under it.
+- Thresher and Furnace: does the bar climb while firing, do shots get stronger past the mark, and does it burst and lock at the top?
+- Land Fortress: H fires a broadside, the bridge gun fires by itself with someone aboard. Hailstorm: hold the view on enemies until they are marked, then H.
+- Siege Gun: V changes the shell. Autocannon Nest: heat, as above. Heavy Mortar: does it lay a ring of six around a group? Ammo Hauler: G braces it.
+- Is there one sound and one puff of smoke for a jump, a hard landing, digging in, a volley and a burst?
+
 First, the models, new in Siegeworks Pre-Release Build 5 and Super Heavy Gear Pre-Release Build 7. (Super Heavy Gear Build 5 never loaded: it asked for animations under names the game does not have.)
 
 - Guns: is it our model, in the armory and in the hands? Do both hands sit on it, does aiming look over its rail, does the flash come from the tip of its barrel? Reload once: the box, drum and shells should move with the hands, and the Sawn-Off should break open.

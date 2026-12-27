@@ -1,6 +1,6 @@
 # Super Heavy Gear
 
-Pre-Release Build 9
+Pre-Release Build 10
 
 Mechs, tanks, support weapons, emplacements, guns, grenades and strikes that hit harder than normal gear, and pay for it by being slow, heavy or short on ammo.
 
@@ -25,12 +25,12 @@ They stand under their own heading, SUPER HEAVY.
 | **Shoulder Tank Cannon** | ← ← → ↑ ↓ ↓ | 8:00 | any | A Recoilless Rifle that fires the Bastion's shells: V picks explosive, sabot for armor, or shrapnel for a crowd. Three shells, and half again the time to load. |
 | **Gatling Autocannon** | ← ← → ↓ ↑ → | 8:00 | any | Autocannon rounds at 380 a minute. Past half heat they explode, and at the top the barrels burst and lock for three seconds. You stand still while it fires, it holds 90, and you carry two spare belts at most. |
 | **Heavy Laser** | ← ← → ← ↑ ↓ | 8:00 | any | Nearly twice the damage of a Laser Cannon. It overheats twice as fast and has only two heat sinks. |
-| **Siege Gun** | ← ↑ ← ↓ → → | 6:00 | any | A manned gun that fires 120mm shells. Fifteen of them, three seconds apart. |
-| **Autocannon Nest** | ← ↑ ← → ↓ ↑ | 5:00 | any | A manned autocannon with 240 rounds and thick armor. It turns slowly, and nothing covers your back. |
-| **Heavy Mortar Sentry** | ← ↑ ← ↑ ↓ ↓ | 5:00 | any | 380mm shells, one every 8 seconds, twelve in all. It does not care who stands where they land. |
+| **Siege Gun** | ← ↑ ← ↓ → → | 6:00 | any | A manned gun that fires 120mm shells. V switches to armor piercing at two rounds per shot. Fifteen rounds in all. |
+| **Autocannon Nest** | ← ↑ ← → ↓ ↑ | 5:00 | any | A manned autocannon with 240 rounds and thick armor. Half heat brings harder hits. Full heat vents around the gun and locks it for five seconds. |
+| **Heavy Mortar Sentry** | ← ↑ ← ↑ ↓ ↓ | 5:00 | any | 380mm shells, one every 8 seconds, twelve in all. It also fires a six-shell ring around nearby groups, three times, at least 40 seconds apart. |
 | **Heavy Shield Relay** | ← ↑ ← ← → ↓ | 2:30 | any | A larger dome that takes two and a half times the punishment, for half as long. |
 | **Shield Wall** | ← ↑ ↓ ← → ↑ | 3:00 | any | A solid wall to stand behind for three minutes, with ammo on its back. It blocks your way too. |
-| **Ammo Hauler** | ← ← ↑ ← ↓ → | 8:00 | any | A Supply Pack with nine boxes. You sprint slower with it on your back. |
+| **Ammo Hauler** | ← ← ↑ ← ↓ → | 8:00 | any | A Supply Pack with nine boxes. You sprint slower with it on your back. G braces it for half damage and half sprint speed. |
 | **Siege Plates** | ← ← ↑ ← → ↑ | 8:00 | any | Super heavy plates to strap on. Barely more than half of the damage gets through, and you sprint a quarter slower. They take the place of a backpack. |
 | **Spinal Lance** | ← → → ↑ ↓ ← | 7:00 | 2 | The flagship's beam gun carves a burning line 150 m long, straight ahead of your throw. |
 | **Final Protocol** | ← → → ↓ ↓ ↑ ↓ | 1:00 | 1 | One missile that drills into the ground and goes off there. You have 20 seconds to be more than 70 m away. Once each mission. |

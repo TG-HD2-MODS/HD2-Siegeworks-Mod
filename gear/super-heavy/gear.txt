@@ -137,6 +137,7 @@ part howitzer_gun 0xE5F64DCC3BFE9DD1
   swap_key 1 1.5
   dug_swap "155MM SIEGE CHARGE" @siege155
   volley H "FIRE MISSION" @fire_mission 35 4 dug
+  burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   brace 1.6
 part heavy_rotary 0x08F6089289C83D22
   named "M30"
@@ -148,6 +149,7 @@ part howitzer_mech EXO45_PATRIOT_EXOSUIT
   view 4.5 1.8 1.25
   view_dug 7.5 4 1.35
   stance G "DIG IN" 1.4
+  burns 0x456B44947B0FB365 - dig 0x1FA1F596769225C2
   digs stake_1 0 0 -0.8
   digs stake_2 0 0 -0.8
   digs stake_3 0 0 -0.8
@@ -214,6 +216,7 @@ strike slam_landing
 part jump_mech EXO45_PATRIOT_EXOSUIT
   view 3.5 1.4 1.2
   slam @slam_landing 8 5
+  burns 0x456B44947B0FB365 - slam 0x1FA1F596769225C2
   burns 0x1D5B667C928CAC38 jet_l jets
   burns 0x1D5B667C928CAC38 jet_r jets
   named "EXO-90"
@@ -222,6 +225,7 @@ part jump_mech EXO45_PATRIOT_EXOSUIT
   mount 0 @jump_left
   mount 1 @jump_right
   jump 9 9 3 14
+  burns 0x456B44947B0FB365 - jump 0xE5F64DCC3BFE9DD1
   scale Health.health 0.9
 call jump_mech_call EXO45_PATRIOT
   title "Grasshopper Exosuit"
@@ -257,6 +261,7 @@ part minigun_left 0xE5F64DCC3BFE9DD1
   scale WeaponData.horizontal_spread 1.4
   scale WeaponData.vertical_spread 1.4
   heat 150 5 "BARRELS" @vent_burst 4 @hot_slug 0.4
+  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   burns 0x456B44947B0FB365 spin hot
   brace 0.25
 part minigun_right 0x08F6089289C83D22
@@ -269,6 +274,7 @@ part minigun_right 0x08F6089289C83D22
   scale WeaponData.horizontal_spread 1.4
   scale WeaponData.vertical_spread 1.4
   heat 150 5 "BARRELS" @vent_burst 4 @hot_slug 0.4
+  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   burns 0x456B44947B0FB365 spin hot
   brace 0.25
 part minigun_mech EXO45_PATRIOT_EXOSUIT
@@ -308,6 +314,7 @@ part flame_arm 0xE5F64DCC3BFE9DD1
   set ProjectileWeapon.fire_rate.1 180
   set ProjectileWeapon.fire_rate.2 180
   heat 45 7 "BOILER" @furnace_burst 5 @hot_fuel 0.5
+  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 240
 part lance_arm 0x08F6089289C83D22
   named "TL-2"
@@ -364,6 +371,7 @@ strike rolling_salvo
 part twin_cannon 0x1FA1F596769225C2
   named "M90-2"
   volley H "ROLLING SALVO" @rolling_salvo 30 6
+  burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
   set WeaponData.horizontal_spread 14
@@ -409,6 +417,7 @@ part giant_gun 0x1FA1F596769225C2
   scale WeaponReload.duration 1.8
 part heavy_bastion TD220_BASTION_MK_XVI
   stance G "LOCK TRACKS" 1.8
+  burns 0x456B44947B0FB365 - dig 0x1FA1F596769225C2
   view_dug 6 3.5 1.3
   view 3 1 1.15
   named "TD-660"
@@ -441,6 +450,7 @@ strike hail
 part rocket_boxes 0x1FA1F596769225C2
   named "MR-24"
   volley H "HAILSTORM" @hail 14 10 locks 8 20 160
+  burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
   title "Rocket Boxes"
   set ProjectileWeapon.projectile @arc_rocket
   set ProjectileWeapon.fire_rate.1 90
@@ -471,6 +481,7 @@ strike broadside
 part fortress_guns 0x1FA1F596769225C2
   named "M90-2"
   volley H "BROADSIDE" @broadside 50 5
+  burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
   set WeaponData.horizontal_spread 14
@@ -611,6 +622,7 @@ part gatling_ac MG206_HEAVY_MACHINE_GUN
   set WeaponMagazine.max_magazines 2
   set WeaponMagazine.magazines_from_supply 1
   heat 55 4 "BARRELS" @gatling_vent 3 @hot_gatling 0.5
+  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   burns 0x456B44947B0FB365 spin hot
   scale WeaponReload.duration 1.4
   scale WeaponData.ergonomics 0.5
@@ -791,7 +803,10 @@ round siege_gun_shell 13
 part siege_gun 0x0E977C49DB7604F9
   named "E/HG-120"
   title "Siege Gun"
-  about "A gun for 120mm shells."
+  about "Press V to switch between high explosive and armor piercing. Armor piercing uses two rounds."
+  swap "HIGH EXPLOSIVE" @siege_gun_shell 3.33 1
+  swap "ARMOR PIERCING" @ap155 3.33 2
+  swap_key V 1
   set ProjectileWeapon.projectile @siege_gun_shell
   set ProjectileWeapon.fire_rate.1 18
   set WeaponMagazine.capacity 15
@@ -801,15 +816,20 @@ part siege_gun 0x0E977C49DB7604F9
   scale Turret.pitch_speed 0.5
 call siege_gun_call EMG101_HMG_EMPLACEMENT
   title "Siege Gun"
-  about "A manned gun that fires 120mm shells. Fifteen of them, three seconds apart."
+  about "A manned gun that fires 120mm shells. V switches to armor piercing at two rounds per shot. Fifteen rounds in all."
   code LULDRR
   cooldown 360
   drops @siege_gun 0x73F8498BFFDCF415
 
+hurt hot_ac30_hurt 202 2
+round hot_ac30 115
+  damage @hot_ac30_hurt
 part ac_nest 0x0E977C49DB7604F9
   named "E/AC-30"
   title "Autocannon Nest"
-  about "Autocannon rounds from behind mech-grade armor."
+  about "Keep firing for harder hits. At full heat it vents and locks for five seconds."
+  heat 32 6 "BARREL" @vent_burst 5 @hot_ac30 0.5
+  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   set ProjectileWeapon.projectile @ac30
   set ProjectileWeapon.fire_rate.1 260
   set WeaponMagazine.capacity 240
@@ -818,7 +838,7 @@ part ac_nest 0x0E977C49DB7604F9
   scale Turret.yaw_speed 0.55
 call ac_nest_call EMG101_HMG_EMPLACEMENT
   title "Autocannon Nest"
-  about "A manned autocannon with 240 rounds and thick armor. It turns slowly, and nothing covers your back."
+  about "A manned autocannon with 240 rounds and thick armor. Half heat brings harder hits. Full heat vents around the gun and locks it for five seconds."
   code LULRDU
   cooldown 300
   drops @ac_nest 0x73F8498BFFDCF415
@@ -829,8 +849,12 @@ blast mortar380_blast 94
   radius 6 13 18
 round mortar380_shell 346
   hits @mortar380_blast
+strike mortar_ring
+  stage 0 ring 9 0 6 0.2 shell @mortar380_shell
 part mortar380 AM12_MORTAR_SENTRY
   named "A/M-380"
+  volley auto "MORTAR RING" @mortar_ring 40 3 110
+  burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   title "Heavy Mortar Sentry"
   set ProjectileWeapon.projectile @mortar380_shell
   set ProjectileWeapon.fire_rate.1 7.5
@@ -839,7 +863,7 @@ part mortar380 AM12_MORTAR_SENTRY
   scale Health.health 1.3
 call mortar380_call AM12_MORTAR_SENTRY
   title "Heavy Mortar Sentry"
-  about "380mm shells, one every 8 seconds, twelve in all. It does not care who stands where they land."
+  about "380mm shells, one every 8 seconds, twelve in all. It also fires a six-shell ring around nearby groups, three times, at least 40 seconds apart."
   code LULUDD
   cooldown 300
   drops @mortar380 0x73F8498BFFDCF415
@@ -949,7 +973,9 @@ gun cluster_grenade G6_FRAG
 part ammo_hauler B1_SUPPLY_PACK
   named "B-9"
   title "Ammo Hauler"
-  about "More than twice the boxes of a Supply Pack."
+  about "Press G to brace the pack. You take half damage but sprint at half speed."
+  stance G "BRACE PACK" 1.5 worn 0.5
+  armor 0.5
   set Deposit.capacity 9
   set Deposit.start_amount 9
   slow 0.85
@@ -958,7 +984,7 @@ part ammo_hauler_rack 0x31400A6A3003E29C
   set HellpodRack.slot1_item @ammo_hauler
 call ammo_hauler_call B1_SUPPLY_PACK
   title "Ammo Hauler"
-  about "A Supply Pack with nine boxes. You sprint slower with it on your back."
+  about "A Supply Pack with nine boxes. You sprint slower with it on your back. G braces it for half damage and half sprint speed."
   code LLULDR
   cooldown 480
   needs B1_SUPPLY_PACK
