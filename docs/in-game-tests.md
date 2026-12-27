@@ -44,6 +44,16 @@ The log also has a `frame rate:` line for every 15 seconds aboard, with where th
 
 Separate from the ship. Siegeworks and Super Heavy Gear only.
 
+New in the next build:
+
+- Grasshopper left arm (`burns ... picked N`): flame nozzle and 15 m stream effects burn only while firing swap 2 (FLAMETHROWER), not on autocannon or laser bolt, and stop when swapped away or blocked within 15 m.
+- Grasshopper left/right arms (`swap ... as` / `sounds`): Tank Cannon plays the Bastion cannon's sound, muzzle flash, casings and shockwave; Flamethrower plays the FLAM-40 loop start/stop sounds with no single shot, casings or muzzle flash.
+- Grasshopper right arm (`swap ... reach`): Tank Cannon barrel reaches forward 0.5 m while selected and pulls back on swap.
+- Bulwark dug-in high arc (`dug_arc`): with stakes down, holding left or right mouse fires high-arc 155mm siege charges every 1.5 s toward the aim point (flat when overhead is blocked along the path, still high when only near the target); works as a joined player, and lets the gun's own shots fire if no host answers.
+- Heavy Laser (`builds`): continuous beam fire climbs the BEAM POWER gauge over 3 s up to 2x damage, bursts at the muzzle and locks for 3 s, including for a joined player's beam hits applied on the host.
+- Shoulder Tank Cannon (`steady` on a gun): crouching or going prone noticeably tightens spread and reduces recoil; standing restores them.
+- Gatling Autocannon (`stance ... hands`): pressing T braces feet while standing or crouching (cannot walk, spread and recoil drop to a fifth), and standing/bracing clears on jump, prone or holstering.
+
 Start here: the ways of playing, new in Siegeworks Pre-Release Build 11 and Super Heavy Gear Pre-Release Build 12. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
 
 - Bulwark: do both arms shoot from their barrels, and can you see past the mech? T digs it in (it stops, the feet stakes go down, the view goes up). Then the roof gun fires by itself, 1 loads the 155mm charge, and H calls five shells ahead.

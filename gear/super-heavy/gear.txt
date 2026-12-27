@@ -73,18 +73,11 @@ hurt ac30_hurt 202 1.1
 round ac30 115
   damage @ac30_hurt
 
-# Burning fuel in lumps, out to about 35 metres.
+# The ring of fire when the furnace's boiler bursts.
 hurt fuel_hurt 266 0.6
 blast fuel_blast 63
   damage @fuel_hurt
   radius 2.5 4 4
-round fuel 280
-  hits @fuel_blast
-  ends @fuel_blast
-  set ProjectileSettings.velocity 42
-  set ProjectileSettings.gravity 1
-  set ProjectileSettings.lifetime 1.1
-  set ProjectileSettings.arming_distance 0
 
 # A thermite lance: a bolt that is gone after 25 metres, melts armor and sets fire.
 hurt lance_hurt 227 0.35
@@ -171,12 +164,28 @@ part howitzer_mech EXO45_PATRIOT_EXOSUIT
   scale Rotation.rotation_turn_speed 0.6
 call howitzer_mech_call EXO45_PATRIOT
   title "Bulwark Exosuit"
-  about "A mech with a 155mm howitzer: high explosive, armor piercing or fire, picked with 1. T drives its stakes into the ground: then it can't walk, it sees further, the howitzer fires siege charges, H calls a fire mission where it points, and the gun on its roof keeps the enemy away by itself."
+  about "A mech with a 155mm howitzer: high explosive, armor piercing or fire, picked with 1. T drives its stakes into the ground: then it can't walk, it sees further, the howitzer lobs siege charges faster and in a high arc, H calls a fire mission where it points, and the gun on its roof keeps the enemy away by itself."
   code LURDDR
   cooldown 600
   uses 2
   drops @howitzer_mech @cargo_dropship
 
+hurt flame_hurt 14 1
+hurt hot_flame_hurt 14 1.7
+round flame 337
+  damage @flame_hurt
+  set ProjectileSettings.pellet_count 3
+  set ProjectileSettings.velocity 60
+  set ProjectileSettings.drag 0
+  set ProjectileSettings.gravity 0.15
+  set ProjectileSettings.lifetime 0.58
+round hot_flame 337
+  damage @hot_flame_hurt
+  set ProjectileSettings.pellet_count 3
+  set ProjectileSettings.velocity 60
+  set ProjectileSettings.drag 0
+  set ProjectileSettings.gravity 0.15
+  set ProjectileSettings.lifetime 0.58
 hurt jump_cannon_hurt 643 0.8
 blast jump_cannon_blast 267
   damage @jump_cannon_hurt
@@ -191,7 +200,7 @@ part jump_right 0x08F6089289C83D22
   set WeaponMagazine.capacity 900
   set WeaponWindUp.wind_up_seconds 0.1
   swap "ROTARY CANNON" @slug 0.1 1
-  swap "TANK CANNON" @jump_cannon 2.6 60 reach 0.5
+  swap "TANK CANNON" @jump_cannon 2.6 60 reach 0.5 as 0x1FA1F596769225C2
   swap "ROCKETS" @jump_rocket 0.7 25
   swap_key 2 1.2
   paced
@@ -203,8 +212,10 @@ part jump_left 0xE5F64DCC3BFE9DD1
   set ProjectileWeapon.fire_rate.2 600
   set WeaponMagazine.capacity 900
   swap "AUTOCANNON" @ac30 0.4 10
-  swap "FLAMETHROWER" spray 35 17 0.35 8
+  swap "FLAMETHROWER" @flame 0.17 3 sounds 1881104745 548193405
   swap "LASER BOLT" @jump_bolt 2.2 60
+  burns 0xA252B7821AAB37D7 muzzle2 fires picked 2
+  burns 0xA252B7821AAB37D7 muzzle2 fires ahead 15 picked 2
   paced
   swap_key 1 1.2
 hurt slam_hurt 445 0.55
@@ -245,6 +256,8 @@ call jump_mech_call EXO45_PATRIOT
 
 # The miniguns heat up. Above 40% they fire burning slugs, at the top they burst and vent.
 hurt hot_slug_hurt 205 2
+  set DamageInfo.status_1_type STATUS_FIRE
+  set DamageInfo.status_1_strength 2
   set DamageInfo.armor_penetration.0 6
   set DamageInfo.armor_penetration.1 6
 round hot_slug 83
@@ -301,24 +314,7 @@ call minigun_mech_call EXO45_PATRIOT
   uses 2
   drops @minigun_mech @cargo_dropship
 
-# The furnace. Its fire is the FLAM-40's stream, twice as thick and carried on 15 metres ahead, with that weapon's sound. What hurts are
-# burning pellets that fly inside it, out to 35 metres. Hot, they burn harder, and a boiler that bursts sets everything around it on fire.
-hurt flame_hurt 14 1
-hurt hot_flame_hurt 14 1.7
-round flame 337
-  damage @flame_hurt
-  set ProjectileSettings.pellet_count 3
-  set ProjectileSettings.velocity 60
-  set ProjectileSettings.drag 0
-  set ProjectileSettings.gravity 0.15
-  set ProjectileSettings.lifetime 0.58
-round hot_flame 337
-  damage @hot_flame_hurt
-  set ProjectileSettings.pellet_count 3
-  set ProjectileSettings.velocity 60
-  set ProjectileSettings.drag 0
-  set ProjectileSettings.gravity 0.15
-  set ProjectileSettings.lifetime 0.58
+# The furnace. Burning fuel pellets fly inside its nozzle and 15 m flame effects, with the FLAM-40 loop sound. Past half heat they burn harder, and a full boiler bursts around it.
 strike furnace_burst
   spares
   stage 0 point 0 0 1 0 blast @fire155_blast
@@ -628,7 +624,7 @@ part tank_cannon_rack 0xDDEE9646723E09D3
   set HellpodRack.slot3_item @tank_cannon_pack
 call tank_cannon_call GR8_RECOILLESS_RIFLE
   title "Shoulder Tank Cannon"
-  about "A Recoilless Rifle that fires the Bastion's shells: T picks explosive, sabot for armor, or shrapnel for a crowd. Three shells, and half again the time to load."
+  about "A Recoilless Rifle that fires the Bastion's shells: T picks explosive, sabot for armor, or shrapnel for a crowd. Crouching steadies it. Three shells, and half again the time to load."
   code LLRUDD
   cooldown 480
   needs GR8_RECOILLESS_RIFLE
@@ -670,7 +666,7 @@ part gatling_ac_rack 0x0FD8B759412815DD
   set HellpodRack.slot1_item @gatling_ac
 call gatling_ac_call MG206_HEAVY_MACHINE_GUN
   title "Gatling Autocannon"
-  about "Autocannon rounds at 380 a minute. Past half heat they explode, and at the top the barrels burst and lock for three seconds. You stand still while it fires, it holds 90, and you carry two spare belts at most."
+  about "Autocannon rounds at 380 a minute. Past half heat they explode, and at the top the barrels burst and lock for three seconds. You stand still while it fires. T plants your feet for a fifth of the recoil. It holds 90, and you carry two spare belts at most."
   code LLRDUR
   cooldown 480
   needs MG206_HEAVY_MACHINE_GUN
@@ -709,7 +705,7 @@ part heavy_laser_rack 0xFDE262593307CA2F
   set HellpodRack.slot1_item @heavy_laser
 call heavy_laser_call LAS98_LASER_CANNON
   title "Heavy Laser"
-  about "Nearly twice the damage of a Laser Cannon. T burns a trench of fire 24 metres long, five times. It overheats twice as fast and has only two heat sinks."
+  about "Nearly twice the damage of a Laser Cannon. Hold the beam and it climbs to double within 3 seconds, then it bursts and locks. T burns a trench of fire 24 metres long, five times. It overheats twice as fast and has only two heat sinks."
   code LLRLUD
   cooldown 480
   needs LAS98_LASER_CANNON
