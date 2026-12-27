@@ -148,7 +148,7 @@ part heavy_rotary 0x08F6089289C83D22
 part howitzer_mech EXO45_PATRIOT_EXOSUIT
   view 4.5 1.8 1.25
   view_dug 7.5 4 1.35
-  stance G "DIG IN" 1.4
+  stance T "DIG IN" 1.4
   burns 0x456B44947B0FB365 - dig 0x1FA1F596769225C2
   digs stake_1 0 0 -0.8
   digs stake_2 0 0 -0.8
@@ -164,7 +164,7 @@ part howitzer_mech EXO45_PATRIOT_EXOSUIT
   scale Rotation.rotation_turn_speed 0.6
 call howitzer_mech_call EXO45_PATRIOT
   title "Bulwark Exosuit"
-  about "A mech with a 155mm howitzer: high explosive, armor piercing or fire, picked with 1. G drives its stakes into the ground: then it can't walk, it sees further, the howitzer fires siege charges, H calls a fire mission where it points, and the gun on its roof keeps the enemy away by itself."
+  about "A mech with a 155mm howitzer: high explosive, armor piercing or fire, picked with 1. T drives its stakes into the ground: then it can't walk, it sees further, the howitzer fires siege charges, H calls a fire mission where it points, and the gun on its roof keeps the enemy away by itself."
   code LURDDR
   cooldown 600
   uses 2
@@ -360,12 +360,14 @@ call dropship_cover_call EXO45_PATRIOT
 
 # ---------------------------------------------------------------- tanks
 
+# The machine gun beside the cannon, with a barrel of its own that its rounds leave from.
+part tank_mg 0x439F9E65C18567DA
+  title "Coaxial Machine Gun"
 hurt twin_hurt 643 0.75
 blast twin_blast 267
   damage @twin_hurt
 round twin_shell 13
   hits @twin_blast
-  set ProjectileSettings.pellet_count 2
 strike rolling_salvo
   stage 0.4 line 32 3 8 0.18 shell @twin_shell
 part twin_cannon 0x1FA1F596769225C2
@@ -374,14 +376,14 @@ part twin_cannon 0x1FA1F596769225C2
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
-  set WeaponData.horizontal_spread 14
-  set WeaponData.vertical_spread 4
+  twin 0.45
 part siege_tank TD220_BASTION_MK_XVI
   view 3 1 1.15
   named "TD-440"
   title "Phalanx"
   about "Two cannons behind one shield, and ammo racks at the back."
   mount 0 @twin_cannon
+  mount 1 @tank_mg
   scale Health.health 1.25
   scale VehicleMotion.steering_response_speed 0.65
   feeds 7 12 0.5 12
@@ -416,7 +418,7 @@ part giant_gun 0x1FA1F596769225C2
   scale ProjectileWeapon.fire_rate.1 0.5
   scale WeaponReload.duration 1.8
 part heavy_bastion TD220_BASTION_MK_XVI
-  stance G "LOCK TRACKS" 1.8
+  stance T "LOCK TRACKS" 1.8
   burns 0x456B44947B0FB365 - dig 0x1FA1F596769225C2
   view_dug 6 3.5 1.3
   view 3 1 1.15
@@ -424,12 +426,13 @@ part heavy_bastion TD220_BASTION_MK_XVI
   title "Bastion Magna"
   about "A Bastion with one giant gun."
   mount 0 @giant_gun
+  mount 1 @tank_mg
   scale Health.health 1.6
   set Health.armor 5
   scale VehicleMotion.steering_response_speed 0.5
 call heavy_bastion_call TD220_BASTION_MK_XVI
   title "Bastion Magna"
-  about "A 203mm gun and thicker armor on a Bastion. G locks its tracks: it can't drive, it sees further, and the gun fires bunker breakers. It loads and steers at half the speed, and there is one for each mission."
+  about "A 203mm gun and thicker armor on a Bastion. T locks its tracks: it can't drive, it sees further, and the gun fires bunker breakers. It loads and steers at half the speed, and there is one for each mission."
   code LRDUDL
   cooldown 900
   uses 1
@@ -452,6 +455,7 @@ part rocket_boxes 0x1FA1F596769225C2
   volley H "HAILSTORM" @hail 14 10 locks 8 20 160
   burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
   title "Rocket Boxes"
+  twin 0.93 turns
   set ProjectileWeapon.projectile @arc_rocket
   set ProjectileWeapon.fire_rate.1 90
   set WeaponMagazine.capacity 24
@@ -463,6 +467,7 @@ part rocket_tank TD220_BASTION_MK_XVI
   title "Hailstorm"
   about "Two boxes of rockets that fly in an arc."
   mount 0 @rocket_boxes
+  mount 1 @tank_mg
   scale Health.health 0.7
   set Turret.pitch_max 45
 call rocket_tank_call TD220_BASTION_MK_XVI
@@ -484,10 +489,9 @@ part fortress_guns 0x1FA1F596769225C2
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
-  set WeaponData.horizontal_spread 14
-  set WeaponData.vertical_spread 4
+  twin 0.465
 part fortress_bridge 0x439F9E65C18567DA
-  title "Bridge Gun"
+  title "Coaxial Cannon"
   set ProjectileWeapon.projectile @slug
   set WeaponMagazine.capacity 1200
 part fortress_left 0xA970CBA66FBEAA11
@@ -575,7 +579,7 @@ part tank_cannon GR8_RECOILLESS_RIFLE
   swap "TANK SHELL" @shoulder_shell 1 1
   swap "SABOT" @sabot_shell 1 1
   swap "SHRAPNEL" @shrapnel_shell 1 1
-  swap_key V 0.8
+  swap_key T 0.8
   scale WeaponReload.duration 1.5
   scale WeaponData.recoil_climb_vertical 1.8
   scale WeaponData.ergonomics 0.6
@@ -592,7 +596,7 @@ part tank_cannon_rack 0xDDEE9646723E09D3
   set HellpodRack.slot3_item @tank_cannon_pack
 call tank_cannon_call GR8_RECOILLESS_RIFLE
   title "Shoulder Tank Cannon"
-  about "A Recoilless Rifle that fires the Bastion's shells: V picks explosive, sabot for armor, or shrapnel for a crowd. Three shells, and half again the time to load."
+  about "A Recoilless Rifle that fires the Bastion's shells: T picks explosive, sabot for armor, or shrapnel for a crowd. Three shells, and half again the time to load."
   code LLRUDD
   cooldown 480
   needs GR8_RECOILLESS_RIFLE
@@ -652,11 +656,11 @@ blast trench_blast 63
 strike burning_trench
   stage 0 line 24 1 11 0.07 blast @trench_blast
 part heavy_laser LAS98_LASER_CANNON
-  volley V "BURN TRENCH" @burning_trench 20 5
+  volley T "BURN TRENCH" @burning_trench 20 5
   burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
   named "LAS-198"
   title "Heavy Laser"
-  about "Press V to burn a trench of fire, 24 metres long, from where you point and away from you. Five uses, 20 seconds apart."
+  about "Press T to burn a trench of fire, 24 metres long, from where you point and away from you. Five uses, 20 seconds apart."
   beams @heavy_beam
   scale WeaponHeat.heat_per_second 2
   set WeaponHeat.starting 1
@@ -668,7 +672,7 @@ part heavy_laser_rack 0xFDE262593307CA2F
   set HellpodRack.slot1_item @heavy_laser
 call heavy_laser_call LAS98_LASER_CANNON
   title "Heavy Laser"
-  about "Nearly twice the damage of a Laser Cannon. V burns a trench of fire 24 metres long, five times. It overheats twice as fast and has only two heat sinks."
+  about "Nearly twice the damage of a Laser Cannon. T burns a trench of fire 24 metres long, five times. It overheats twice as fast and has only two heat sinks."
   code LLRLUD
   cooldown 480
   needs LAS98_LASER_CANNON
@@ -697,7 +701,7 @@ round belt_fire 241
 gun belt_rifle R63CS_DILIGENCE_COUNTER_SNIPER
   named "BR-150"
   title "Belt-Fed Battle Rifle"
-  about "A battle rifle with a 150-round box. V changes the ammo: ball, armor piercing, high explosive or incendiary. A special round takes the place of three."
+  about "A battle rifle with a 150-round box. T changes the ammo: ball, armor piercing, high explosive or incendiary. A special round takes the place of three."
   fires @belt_ball
   take WeaponData.fire_modes.0 AR23_LIBERATOR
   take WeaponData.fire_modes.1 AR23_LIBERATOR
@@ -713,7 +717,7 @@ gun belt_rifle R63CS_DILIGENCE_COUNTER_SNIPER
   swap "ARMOR PIERCING" @belt_ap 0.12 3
   swap "HIGH EXPLOSIVE" @belt_he 0.2 3
   swap "INCENDIARY" @belt_fire 0.12 3
-  swap_key V 1.5
+  swap_key T 1.5
 
 hurt big_slug_hurt 176 2.5
   set DamageInfo.armor_penetration.0 5
@@ -789,7 +793,7 @@ round sawnoff_both 280
 gun sawnoff_gl P2_PEACEMAKER
   named "GP-2"
   title "Sawn-Off Grenade Launcher"
-  about "Two fat barrels and six more grenades. V changes between one barrel and both at once. It does not throw far."
+  about "Two fat barrels and six more grenades. T changes between one barrel and both at once. It does not throw far."
   fires @sawnoff_one
   set ProjectileWeapon.fire_rate.1 120
   scale WeaponData.recoil_climb_vertical 5
@@ -798,7 +802,7 @@ gun sawnoff_gl P2_PEACEMAKER
   spare 3
   swap "ONE BARREL" @sawnoff_one 0.5 1
   swap "BOTH BARRELS" @sawnoff_both 0.5 2
-  swap_key V 0.3
+  swap_key T 0.3
 
 # ---------------------------------------------------------------- emplacements and defenses
 
@@ -810,10 +814,10 @@ round siege_gun_shell 13
 part siege_gun 0x0E977C49DB7604F9
   named "E/HG-120"
   title "Siege Gun"
-  about "Press V to switch between high explosive and armor piercing. Armor piercing uses two rounds."
+  about "Press T to switch between high explosive and armor piercing. Armor piercing uses two rounds."
   swap "HIGH EXPLOSIVE" @siege_gun_shell 3.33 1
   swap "ARMOR PIERCING" @ap155 3.33 2
-  swap_key V 1
+  swap_key T 1
   set ProjectileWeapon.projectile @siege_gun_shell
   set ProjectileWeapon.fire_rate.1 18
   set WeaponMagazine.capacity 15
@@ -823,7 +827,7 @@ part siege_gun 0x0E977C49DB7604F9
   scale Turret.pitch_speed 0.5
 call siege_gun_call EMG101_HMG_EMPLACEMENT
   title "Siege Gun"
-  about "A manned gun that fires 120mm shells. V switches to armor piercing at two rounds per shot. Fifteen rounds in all."
+  about "A manned gun that fires 120mm shells. T switches to armor piercing at two rounds per shot. Fifteen rounds in all."
   code LULDRR
   cooldown 360
   drops @siege_gun 0x73F8498BFFDCF415
@@ -980,8 +984,8 @@ gun cluster_grenade G6_FRAG
 part ammo_hauler B1_SUPPLY_PACK
   named "B-9"
   title "Ammo Hauler"
-  about "Press G to brace the pack. You take half damage but sprint at half speed."
-  stance G "BRACE PACK" 1.5 worn 0.5
+  about "Press T to brace the pack. You take half damage but sprint at half speed."
+  stance T "BRACE PACK" 1.5 worn 0.5
   armor 0.5
   set Deposit.capacity 9
   set Deposit.start_amount 9
@@ -991,7 +995,7 @@ part ammo_hauler_rack 0x31400A6A3003E29C
   set HellpodRack.slot1_item @ammo_hauler
 call ammo_hauler_call B1_SUPPLY_PACK
   title "Ammo Hauler"
-  about "A Supply Pack with nine boxes. You sprint slower with it on your back. G braces it for half damage and half sprint speed."
+  about "A Supply Pack with nine boxes. You sprint slower with it on your back. T braces it for half damage and half sprint speed."
   code LLULDR
   cooldown 480
   needs B1_SUPPLY_PACK

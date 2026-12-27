@@ -122,11 +122,11 @@ The numbers are first proposals, compared with the gear each is based on, and ch
 | [Shoulder-fired tank cannon](pictures/gear/tank_cannon.jpg) | Support weapon | Recoilless Rifle with the Bastion's shell | - | 3 shells, half again the reload time |
 | [Handheld gatling autocannon](pictures/gear/gatling_ac.jpg) | Support weapon | Heavy Machine Gun with autocannon rounds and a spin-up | - | You stand still while it fires, 90 rounds |
 | [Heavy laser](pictures/gear/heavy_laser.jpg) | Support weapon | Laser Cannon with a beam of our own | Copies the beam's looks once the game has loaded them | Overheats twice as fast, 2 heat sinks |
-| [Belt-fed battle rifle](pictures/gear/belt_rifle.jpg) | Primary | Diligence Counter Sniper with 150 rounds and full auto | Four kinds of ammo on V | Slow to aim, 6-second reload |
+| [Belt-fed battle rifle](pictures/gear/belt_rifle.jpg) | Primary | Diligence Counter Sniper with 150 rounds and full auto | Four kinds of ammo on T | Slow to aim, 6-second reload |
 | [Heavy slug cannon](pictures/gear/slug_cannon.jpg) | Primary | Slugger at 2.5 times the damage | - | 4 shots, slow round, heavy recoil |
 | [Drum-fed explosive shotgun](pictures/gear/drum_shotgun.jpg) | Primary | Breaker with three small blasts a shot | Holds it to three spare drums | Hurts you up close |
 | [Hand cannon](pictures/gear/hand_cannon.jpg) | Secondary | Peacemaker with one huge round | Holds it to 4 rounds | 4 shots, heavy recoil |
-| [Sawn-off grenade launcher](pictures/gear/sawnoff_gl.jpg) | Secondary | Peacemaker with grenades | One or both barrels on V | 6 more grenades, short range |
+| [Sawn-off grenade launcher](pictures/gear/sawnoff_gl.jpg) | Secondary | Peacemaker with grenades | One or both barrels on T | 6 more grenades, short range |
 | [Bunker-buster charge](pictures/gear/bunker_buster.jpg) | Grenade | G-16 Impact | Sticks, waits 2.5 seconds, then goes off | Carry 2 |
 | [Big sticky bomb](pictures/gear/sticky_bomb.jpg) | Grenade | G-16 Impact | Sticks to an enemy and rides along for 6 seconds | Carry 2, short throw |
 | [Cluster grenade](pictures/gear/cluster_grenade.jpg) | Grenade | G-6 Frag | Scatters 12 bomblets | Carry 3, hits friends too |
