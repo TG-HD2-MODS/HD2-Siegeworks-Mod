@@ -44,7 +44,7 @@ The log also has a `frame rate:` line for every 15 seconds aboard, with where th
 
 Separate from the ship. Siegeworks and Super Heavy Gear only.
 
-New in the next build:
+New in Siegeworks Pre-Release Build 12 and Super Heavy Gear Pre-Release Build 14:
 
 - Grasshopper left arm (`burns ... picked N`): flame nozzle and 15 m stream effects burn only while firing swap 2 (FLAMETHROWER), not on autocannon or laser bolt, and stop when swapped away or blocked within 15 m.
 - Grasshopper left/right arms (`swap ... as` / `sounds`): Tank Cannon plays the Bastion cannon's sound, muzzle flash, casings and shockwave; Flamethrower plays the FLAM-40 loop start/stop sounds with no single shot, casings or muzzle flash.
@@ -54,7 +54,7 @@ New in the next build:
 - Shoulder Tank Cannon (`steady` on a gun): crouching or going prone noticeably tightens spread and reduces recoil; standing restores them.
 - Gatling Autocannon (`stance ... hands`): pressing T braces feet while standing or crouching (cannot walk, spread and recoil drop to a fifth), and standing/bracing clears on jump, prone or holstering.
 
-Start here: the ways of playing, new in Siegeworks Pre-Release Build 11 and Super Heavy Gear Pre-Release Build 12. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
+Start here: the ways of playing, new in Siegeworks Pre-Release Build 11 and Super Heavy Gear Pre-Release Build 13. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
 
 - Bulwark: do both arms shoot from their barrels, and can you see past the mech? T digs it in (it stops, the feet stakes go down, the view goes up). Then the roof gun fires by itself, 1 loads the 155mm charge, and H calls five shells ahead.
 - Grasshopper: Space jumps, with flames only then. Coming down hard hits what is under it.
