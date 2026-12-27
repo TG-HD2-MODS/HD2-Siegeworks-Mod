@@ -844,6 +844,7 @@ part siege_gun 0x0E977C49DB7604F9
   swap "HIGH EXPLOSIVE" @siege_gun_shell 3.33 1
   swap "ARMOR PIERCING" @ap155 3.33 2
   swap_key T 1
+  view 1.5 0.9 1.1
   set ProjectileWeapon.projectile @siege_gun_shell
   set ProjectileWeapon.fire_rate.1 18
   set WeaponMagazine.capacity 15
@@ -1013,15 +1014,15 @@ part ammo_hauler B1_SUPPLY_PACK
   about "Press T to brace the pack. You take half damage but sprint at half speed."
   stance T "BRACE PACK" 1.5 worn 0.5
   armor 0.5
-  set Deposit.capacity 9
-  set Deposit.start_amount 9
-  slow 0.85
+  set Deposit.capacity 16
+  set Deposit.start_amount 16
+  slow 0.78
 part ammo_hauler_rack 0x31400A6A3003E29C
   set HellpodRack.slot0_item @ammo_hauler
   set HellpodRack.slot1_item @ammo_hauler
 call ammo_hauler_call B1_SUPPLY_PACK
   title "Ammo Hauler"
-  about "A Supply Pack with nine boxes. You sprint slower with it on your back. T braces it for half damage and half sprint speed."
+  about "Sixteen boxes on your back, and each one you hand out is gone from the racks. You sprint slower under them. T braces it for half damage and half sprint speed."
   code LLULDR
   cooldown 480
   needs B1_SUPPLY_PACK

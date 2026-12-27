@@ -30,7 +30,7 @@ They stand under their own heading, SUPER HEAVY.
 | **Heavy Mortar Sentry** | ← ↑ ← ↑ ↓ ↓ | 5:00 | any | 380mm shells, one every 8 seconds, twelve in all. It also fires a six-shell ring around nearby groups, three times, at least 40 seconds apart. |
 | **Heavy Shield Relay** | ← ↑ ← ← → ↓ | 2:30 | any | A larger dome that takes two and a half times the punishment, for half as long. |
 | **Shield Wall** | ← ↑ ↓ ← → ↑ | 3:00 | any | A solid wall to stand behind for three minutes, with ammo on its back. It blocks your way too. |
-| **Ammo Hauler** | ← ← ↑ ← ↓ → | 8:00 | any | A Supply Pack with nine boxes. You sprint slower with it on your back. T braces it for half damage and half sprint speed. |
+| **Ammo Hauler** | ← ← ↑ ← ↓ → | 8:00 | any | Sixteen boxes on your back, and each one you hand out is gone from the racks. You sprint slower under them. T braces it for half damage and half sprint speed. |
 | **Siege Plates** | ← ← ↑ ← → ↑ | 8:00 | any | Super heavy plates to strap on. Barely more than half of the damage gets through, and you sprint a quarter slower. They take the place of a backpack. |
 | **Spinal Lance** | ← → → ↑ ↓ ← | 7:00 | 2 | The flagship's beam gun carves a burning line 150 m long, straight ahead of your throw. |
 | **Final Protocol** | ← → → ↓ ↓ ↑ ↓ | 1:00 | 1 | One missile that drills into the ground and goes off there. You have 20 seconds to be more than 70 m away. Once each mission. |
