@@ -44,7 +44,7 @@ The log also has a `frame rate:` line for every 15 seconds aboard, with where th
 
 Separate from the ship. Siegeworks and Super Heavy Gear only.
 
-Start here: the ways of playing, new in Siegeworks Pre-Release Build 11 and Super Heavy Gear Pre-Release Build 12. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
+Start here: the ways of playing, new in Siegeworks Pre-Release Build 11 and Super Heavy Gear Pre-Release Build 13. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
 
 - Bulwark: do both arms shoot from their barrels, and can you see past the mech? T digs it in (it stops, the feet stakes go down, the view goes up). Then the roof gun fires by itself, 1 loads the 155mm charge, and H calls five shells ahead.
 - Grasshopper: Space jumps, with flames only then. Coming down hard hits what is under it.
