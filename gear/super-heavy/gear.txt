@@ -50,7 +50,11 @@ blast siege155_blast 94
   radius 7 14 20
 round siege155 13
   hits @siege155_blast
-  scale ProjectileSettings.velocity 1.15
+  set ProjectileSettings.velocity 65
+  set ProjectileSettings.gravity 1
+  set ProjectileSettings.drag 0
+  set ProjectileSettings.lifetime 16
+  set ProjectileSettings.lifetime_variance 0
   title "155mm siege charge"
 strike fire_mission
   warn 2 "FIRE MISSION"
@@ -138,6 +142,7 @@ part howitzer_gun 0xE5F64DCC3BFE9DD1
   swap "155MM FIRE" @fire155 3 1
   swap_key 1 1.5
   dug_swap "155MM SIEGE CHARGE" @siege155
+  dug_arc 1.5 65
   volley H "FIRE MISSION" @fire_mission 35 4 dug
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   brace 1.6
@@ -186,7 +191,7 @@ part jump_right 0x08F6089289C83D22
   set WeaponMagazine.capacity 900
   set WeaponWindUp.wind_up_seconds 0.1
   swap "ROTARY CANNON" @slug 0.1 1
-  swap "TANK CANNON" @jump_cannon 2.6 60
+  swap "TANK CANNON" @jump_cannon 2.6 60 reach 0.5
   swap "ROCKETS" @jump_rocket 0.7 25
   swap_key 2 1.2
   paced
@@ -198,7 +203,7 @@ part jump_left 0xE5F64DCC3BFE9DD1
   set ProjectileWeapon.fire_rate.2 600
   set WeaponMagazine.capacity 900
   swap "AUTOCANNON" @ac30 0.4 10
-  swap "FLAMETHROWER" @fuel 0.35 8
+  swap "FLAMETHROWER" spray 35 17 0.35 8
   swap "LASER BOLT" @jump_bolt 2.2 60
   paced
   swap_key 1 1.2
@@ -597,6 +602,7 @@ blast shrapnel_blast 176
 round shrapnel_shell 13
   hits @shrapnel_blast
 part tank_cannon GR8_RECOILLESS_RIFLE
+  steady 0.35 0.4
   named "GR-90"
   title "Shoulder Tank Cannon"
   about "The Bastion's shell, from the shoulder."
@@ -641,6 +647,7 @@ strike gatling_vent
   spares
   stage 0 point 0 0 1 0 blast @vent_blast
 part gatling_ac MG206_HEAVY_MACHINE_GUN
+  stance T "PLANT FEET" 0.3 hands
   named "AC-30"
   title "Gatling Autocannon"
   about "An autocannon with a motor."
@@ -681,7 +688,11 @@ blast trench_blast 63
   radius 2.5 4 5
 strike burning_trench
   stage 0 line 24 1 11 0.07 blast @trench_blast
+strike laser_burst
+  spares
+  stage 0 point 0 0 1 0 blast @trench_blast
 part heavy_laser LAS98_LASER_CANNON
+  builds 3 2 "BEAM POWER" @laser_burst 3
   volley T "BURN TRENCH" @burning_trench 20 5
   burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
   named "LAS-198"
