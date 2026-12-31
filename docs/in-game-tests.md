@@ -44,6 +44,16 @@ The log also has a `frame rate:` line for every 15 seconds aboard, with where th
 
 Separate from the ship. Siegeworks and Super Heavy Gear only.
 
+New in Siegeworks Pre-Release Build 13 and Super Heavy Gear Pre-Release Build 15:
+
+- Siege Plates: put the pack on. It should unfold over the whole body within 2.5 seconds, back and chest first, helmet last, and every piece should then move with the body: walk, sprint, crouch, go prone, dive. Take it off: it folds back in just over a second.
+- Aim down the sights in first person with it on: no piece in the way.
+- Its jump, on the Jump Pack's own key: clearly lower than the usual Jump Pack, and the flames leave the suit's own nozzles.
+- Its shoulder gun: up once the suit is closed, bursts of four at enemies within 35 metres by itself, with a flash and a sound. It folds down for a jump and while prone. `SHOULDER GUN 240` counts down.
+- Bulwark, Siege Tank, Hailstorm, Land Fortress (H) and the Heavy Mortar: every shot of the salvo leaves a barrel with a flash, and uses up a round of the gun.
+- Furnace: a stream of fire, from the arm.
+- In co-op: is the suit on a teammate closed on your screen too?
+
 New in Siegeworks Pre-Release Build 12 and Super Heavy Gear Pre-Release Build 14:
 
 - Grasshopper left arm (`burns ... picked N`): flame nozzle and 15 m stream effects burn only while firing swap 2 (FLAMETHROWER), not on autocannon or laser bolt, and stop when swapped away or blocked within 15 m.
@@ -56,7 +66,7 @@ New in Siegeworks Pre-Release Build 12 and Super Heavy Gear Pre-Release Build 14
 
 Start here: the ways of playing, new in Siegeworks Pre-Release Build 11 and Super Heavy Gear Pre-Release Build 13. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
 
-- Bulwark: do both arms shoot from their barrels, and can you see past the mech? T digs it in (it stops, the feet stakes go down, the view goes up). Then the roof gun fires by itself, 1 loads the 155mm charge, and H calls five shells ahead.
+- Bulwark: do both arms shoot from their barrels, and can you see past the mech? T digs it in (it stops, the feet stakes go down, the view goes up). Then the roof gun fires by itself, 1 loads the 155mm charge, and H fires four of them one after the other.
 - Grasshopper: Space jumps, with flames only then. Coming down hard hits what is under it.
 - Thresher and Furnace: does the bar climb while firing, do shots get stronger past the mark, and does it burst and lock at the top?
 - Land Fortress: H fires a broadside, the bridge gun fires by itself with someone aboard. Hailstorm: hold the view on enemies until they are marked, then H.

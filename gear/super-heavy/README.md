@@ -1,6 +1,6 @@
 # Super Heavy Gear
 
-Pre-Release Build 14
+Pre-Release Build 15
 
 Mechs, tanks, support weapons, emplacements, guns, grenades and strikes that hit harder than normal gear, and pay for it by being slow, heavy or short on ammo.
 
@@ -31,7 +31,7 @@ They stand under their own heading, SUPER HEAVY.
 | **Heavy Shield Relay** | ← ↑ ← ← → ↓ | 2:30 | any | A larger dome that takes two and a half times the punishment, for half as long. |
 | **Shield Wall** | ← ↑ ↓ ← → ↑ | 3:00 | any | A solid wall to stand behind for three minutes, with ammo on its back. It blocks your way too. |
 | **Ammo Hauler** | ← ← ↑ ← ↓ → | 8:00 | any | Sixteen boxes on your back, and each one you hand out is gone from the racks. You sprint slower under them. T braces it for half damage and half sprint speed. |
-| **Siege Plates** | ← ← ↑ ← → ↑ | 8:00 | any | Super heavy plates to strap on. Barely more than half of the damage gets through, and you sprint a quarter slower. They take the place of a backpack. |
+| **Siege Plates** | ← ← ↑ ← → ↑ | 8:00 | any | A backpack that unfolds into armor over your whole body. A third less damage gets through. The gun on its shoulder fires at enemies by itself while you stand on the ground, and its jump pack has 60% less lift than the usual one. You sprint a little slower. |
 | **Spinal Lance** | ← → → ↑ ↓ ← | 7:00 | 2 | The flagship's beam gun carves a burning line 150 m long, straight ahead of your throw. |
 | **Final Protocol** | ← → → ↓ ↓ ↑ ↓ | 1:00 | 1 | One missile that drills into the ground and goes off there. You have 20 seconds to be more than 70 m away. Once each mission. |
 

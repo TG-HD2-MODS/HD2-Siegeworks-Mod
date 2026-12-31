@@ -13,6 +13,8 @@ holds 0x68E80476C1C602F5 0xEA6967F8565A2D76 0x8C5A99A9A40D5B8D 0x9BC33B7058A2BD5
 holds PACKAGE_PELICAN_GUNSHIP
 # The FLAM-40, for its fire and its sound.
 holds 0x784671F2B3A4DA79
+# The Liberator, for the shoulder gun's round, flash and sound.
+holds 0xDBD9381F9EA9788F
 # The smoke that hot barrels give off.
 holds 0x23BB68BD2E366FDF
 
@@ -129,6 +131,7 @@ part howitzer_gun 0xE5F64DCC3BFE9DD1
   dug_arc 1.5 65
   barrage H "RAPID FIRE" 4 0.7 25 spot 4 dug high
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
+  burns flash muzzle volley 0x1FA1F596769225C2
   brace 1.6
 part heavy_rotary 0x08F6089289C83D22
   named "M30"
@@ -146,6 +149,7 @@ part howitzer_mech EXO45_PATRIOT_EXOSUIT
   digs stake_3 0 0 -0.8
   digs stake_4 0 0 -0.8
   watch gyaw gpitch gmuz @slug 420 60 180 600 driver dug
+  burns flash gmuz volley 0x08F6089289C83D22
   named "EXO-155"
   title "Bulwark Exosuit"
   about "A walker built around a 155mm howitzer. It plants its feet for every shell."
@@ -378,6 +382,7 @@ part twin_cannon 0x1FA1F596769225C2
   named "M90-2"
   barrage H "ROLLING SALVO" 6 0.35 30 walk 7 round @salvo_shell
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
+  burns flash muzzle volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
   twin 0.45
@@ -457,6 +462,7 @@ part rocket_boxes 0x1FA1F596769225C2
   named "MR-24"
   barrage H "HAILSTORM" 8 0.15 20 marks 20
   burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
+  burns flash muzzle volley 0xE5F64DCC3BFE9DD1
   title "Rocket Boxes"
   twin 0.93 turns
   set ProjectileWeapon.projectile @arc_rocket
@@ -487,6 +493,7 @@ part fortress_guns 0x1FA1F596769225C2
   named "M90-2"
   barrage H "BROADSIDE" 6 0.35 45 across 5 round @salvo_shell
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
+  burns flash muzzle volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
   twin 0.465
@@ -526,6 +533,7 @@ part fortress_rear 0xA970CBA66FBEAA11
   scale Health.health 2
 part fortress TD220_BASTION_MK_XVI
   watch gyaw gpitch gmuz @slug 420 65 180 1200 driver
+  burns flash gmuz volley 0x08F6089289C83D22
   view 5 2 1.2
   named "TD-1000"
   title "Land Fortress"
@@ -875,6 +883,7 @@ part mortar380 AM12_MORTAR_SENTRY
   named "A/M-380"
   barrage auto "MORTAR RING" 6 0.8 40 ring 8 high round @mortar_high_shell
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
+  burns flash muzzle volley 0x1FA1F596769225C2
   title "Heavy Mortar Sentry"
   set ProjectileWeapon.projectile @mortar380_shell
   set ProjectileWeapon.fire_rate.1 7.5
@@ -1010,24 +1019,54 @@ call ammo_hauler_call B1_SUPPLY_PACK
   needs B1_SUPPLY_PACK
   drops @ammo_hauler_rack 0x73F8498BFFDCF415
 
-# HellForge cannot add armor yet, so the plates come as a backpack.
-part siege_plates B1_SUPPLY_PACK
+# A pack that closes around the whole body. Its base is the Jump Pack: the jump is the game's own, with weaker thrust. A jump's height
+# goes with the square of its speed, so 0.63 of the speed leaves 0.4 of the height.
+round shoulder_round 276
+part siege_plates LIFT850_JUMP_PACK
   named "SA-100"
   title "Siege Plates"
-  about "Layered plates with a frame that carries them."
-  set Deposit.capacity 1
-  set Deposit.start_amount 1
-  armor 0.55
-  slow 0.75
-part siege_plates_rack 0x31400A6A3003E29C
+  about "Armor that unfolds over the whole body, with a shoulder gun and a weak jump pack."
+  scale Jumppack.vertical_launch_velocity 0.63
+  scale Jumppack.sustain_thrust 0.63
+  armor 0.67
+  slow 0.88
+  watch gyaw gpitch gmuz @shoulder_round 420 35 100 240 worn burst 4 1.2
+  burns flash gmuz volley AR23_LIBERATOR
+  suit 2.5 1.2 MG206_HEAVY_MACHINE_GUN
+  suit_piece back 0 chest
+  suit_piece collar 1 chest
+  suit_piece chest 2 chest
+  suit_piece shoulder_r 2 r_shoulder
+  suit_piece shoulder_l 2 l_shoulder
+  suit_piece belly 3 spine1
+  suit_piece arm_r 3 r_shoulder
+  suit_piece arm_l 3 l_shoulder
+  suit_piece hips 4 boss
+  suit_piece forearm_r 4 r_elbow
+  suit_piece forearm_l 4 l_elbow
+  suit_piece thigh_r 5 r_thigh
+  suit_piece thigh_l 5 l_thigh
+  suit_piece hand_r 5 r_hand
+  suit_piece hand_l 5 l_hand
+  suit_piece knee_r 6 r_knee
+  suit_piece knee_l 6 l_knee
+  suit_piece shin_r 7 r_knee
+  suit_piece shin_l 7 l_knee
+  suit_piece calf_r 7 r_knee
+  suit_piece calf_l 7 l_knee
+  suit_piece boot_r 8 r_foot
+  suit_piece boot_l 8 l_foot
+  suit_piece helmet 9 head
+  suit_piece face 10 head
+part siege_plates_rack 0x61353DF120F27732
   set HellpodRack.slot0_item @siege_plates
   set HellpodRack.slot1_item @siege_plates
-call siege_plates_call B1_SUPPLY_PACK
+call siege_plates_call LIFT850_JUMP_PACK
   title "Siege Plates"
-  about "Super heavy plates to strap on. Barely more than half of the damage gets through, and you sprint a quarter slower. They take the place of a backpack."
+  about "A backpack that unfolds into armor over your whole body. A third less damage gets through. The gun on its shoulder fires at enemies by itself while you stand on the ground, and its jump pack has 60% less lift than the usual one. You sprint a little slower."
   code LLULRU
   cooldown 480
-  needs B1_SUPPLY_PACK
+  needs LIFT850_JUMP_PACK
   drops @siege_plates_rack 0x73F8498BFFDCF415
 
 booster heavy_crew VITALITY_ENHANCEMENT
