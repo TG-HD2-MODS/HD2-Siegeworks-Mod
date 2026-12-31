@@ -42,7 +42,7 @@ round fire155 13
   hits @fire155_blast
   title "155mm incendiary"
 
-# Only dug in: a shell with a bigger charge, and a fire mission of five.
+# Only dug in: a shell with a bigger charge, and four of them one after the other.
 hurt siege155_hurt 445 1.2
   set DamageInfo.demolition 60
 blast siege155_blast 94
@@ -56,9 +56,6 @@ round siege155 13
   set ProjectileSettings.lifetime 16
   set ProjectileSettings.lifetime_variance 0
   title "155mm siege charge"
-strike fire_mission
-  warn 2 "FIRE MISSION"
-  stage 1.5 scatter 9 0 5 0.55 shell @he155
 
 # The heavy machine cannon's slug: slower to fire than the Patriot's gun, and it goes through more.
 hurt slug_hurt 205 1.15
@@ -72,12 +69,6 @@ round slug 83
 hurt ac30_hurt 202 0.9
 round ac30 115
   damage @ac30_hurt
-
-# The ring of fire when the furnace's boiler bursts.
-hurt fuel_hurt 266 0.6
-blast fuel_blast 63
-  damage @fuel_hurt
-  radius 2.5 4 4
 
 # A thermite lance: a bolt that is gone after 25 metres, melts armor and sets fire.
 hurt lance_hurt 227 0.35
@@ -136,7 +127,7 @@ part howitzer_gun 0xE5F64DCC3BFE9DD1
   swap_key 1 1.5
   dug_swap "155MM SIEGE CHARGE" @siege155
   dug_arc 1.5 65
-  volley H "FIRE MISSION" @fire_mission 35 4 dug
+  barrage H "RAPID FIRE" 4 0.7 25 spot 4 dug high
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   brace 1.6
 part heavy_rotary 0x08F6089289C83D22
@@ -164,7 +155,7 @@ part howitzer_mech EXO45_PATRIOT_EXOSUIT
   scale Rotation.rotation_turn_speed 0.6
 call howitzer_mech_call EXO45_PATRIOT
   title "Bulwark Exosuit"
-  about "A mech with a 155mm howitzer: high explosive, armor piercing or fire, picked with 1. T drives its stakes into the ground: then it can't walk, it sees further, the howitzer lobs siege charges faster and in a high arc, H calls a fire mission where it points, and the gun on its roof keeps the enemy away by itself."
+  about "A mech with a 155mm howitzer: high explosive, armor piercing or fire, picked with 1. T drives its stakes into the ground: then it can't walk, it sees further, the howitzer lobs siege charges faster and in a high arc, H fires four of them one after the other, and the gun on its roof keeps the enemy away by itself."
   code LURDDR
   cooldown 600
   uses 2
@@ -223,14 +214,9 @@ hurt slam_hurt 445 0.3
 blast slam_blast 176
   damage @slam_hurt
   radius 2.5 5 8
-hurt slam_ring_hurt 375 0.5
-blast slam_ring_blast 361
-  damage @slam_ring_hurt
-  radius 2 4 6
 strike slam_landing
   spares
   stage 0 point 0 0 1 0 blast @slam_blast
-  stage 0.08 ring 6 0.5 8 0.02 blast @slam_ring_blast
 part jump_mech EXO45_PATRIOT_EXOSUIT
   view 3.5 1.4 1.2
   slam @slam_landing 8 5
@@ -247,14 +233,14 @@ part jump_mech EXO45_PATRIOT_EXOSUIT
   scale Health.health 0.8
 call jump_mech_call EXO45_PATRIOT
   title "Grasshopper Exosuit"
-  about "A mech that jumps. 1 and 2 turn the drum on the left and the right arm, Space fires the jets, and coming down hard crushes whatever is within 7 m. One load of ammo feeds all three guns of an arm."
+  about "A mech that jumps. 1 and 2 turn the drum on the left and the right arm, Space fires the jets, and coming down hard crushes whatever is within 5 m. One load of ammo feeds all three guns of an arm."
   code LUUDRU
   needs LIFT850_JUMP_PACK
   cooldown 600
   uses 2
   drops @jump_mech @cargo_dropship
 
-# The miniguns heat up. Above 40% they fire burning slugs, at the top they burst and vent.
+# The miniguns heat up. Above 40% they fire burning slugs, at the top they lock and steam.
 hurt hot_slug_hurt 205 1.3
   set DamageInfo.status_1_type STATUS_FIRE
   set DamageInfo.status_1_strength 2
@@ -263,13 +249,6 @@ hurt hot_slug_hurt 205 1.3
 round hot_slug 83
   damage @hot_slug_hurt
   scale ProjectileSettings.velocity 1.2
-hurt vent_hurt 375 1
-blast vent_blast 63
-  damage @vent_hurt
-  radius 4 7 9
-strike vent_burst
-  spares
-  stage 0 point 0 0 1 0 blast @vent_blast
 part minigun_left 0xE5F64DCC3BFE9DD1
   named "M12"
   title "Eight-Barrel Minigun"
@@ -280,7 +259,7 @@ part minigun_left 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 1200
   scale WeaponData.horizontal_spread 1.4
   scale WeaponData.vertical_spread 1.4
-  heat 150 5 "BARRELS" @vent_burst 4 @hot_slug 0.4
+  heat 150 5 "BARRELS" - 4 @hot_slug 0.4
   burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   burns 0x456B44947B0FB365 spin hot
   brace 0.25
@@ -293,7 +272,7 @@ part minigun_right 0x08F6089289C83D22
   scale WeaponWindUp.wind_up_seconds 1.6
   scale WeaponData.horizontal_spread 1.4
   scale WeaponData.vertical_spread 1.4
-  heat 150 5 "BARRELS" @vent_burst 4 @hot_slug 0.4
+  heat 150 5 "BARRELS" - 4 @hot_slug 0.4
   burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   burns 0x456B44947B0FB365 spin hot
   brace 0.25
@@ -308,17 +287,13 @@ part minigun_mech EXO45_PATRIOT_EXOSUIT
   scale Rotation.rotation_turn_speed 0.55
 call minigun_mech_call EXO45_PATRIOT
   title "Thresher Exosuit"
-  about "Two eight-barrel miniguns and 2,400 rounds. Hot barrels fire burning slugs that go through more, but at the top they burst: fire all around it, and four seconds without a gun. It stands still while they fire."
+  about "Two eight-barrel miniguns and 2,400 rounds. Hot barrels fire burning slugs that go through more, but at the top they lock and steam for four seconds. It stands still while they fire."
   code LURRLL
   cooldown 600
   uses 2
   drops @minigun_mech @cargo_dropship
 
-# The furnace. Burning fuel pellets fly inside its nozzle and 15 m flame effects, with the FLAM-40 loop sound. Past half heat they burn harder, and a full boiler bursts around it.
-strike furnace_burst
-  spares
-  stage 0 point 0 0 1 0 blast @fire155_blast
-  stage 0.1 ring 7 1 10 0.03 blast @fuel_blast
+# The furnace. Burning fuel pellets fly inside its nozzle and 15 m flame effects, with the FLAM-40 loop sound. Past half heat they burn harder, and a full boiler locks.
 part flame_arm 0xE5F64DCC3BFE9DD1
   named "F-155"
   title "Fuel Thrower"
@@ -334,7 +309,7 @@ part flame_arm 0xE5F64DCC3BFE9DD1
   set ProjectileWeapon.casing_audio_event 0
   set ProjectileWeapon.casing_impact_type 0
   set ProjectileWeapon.shockwave_type 0
-  heat 72 7 "BOILER" @furnace_burst 5 @hot_flame 0.5
+  heat 72 7 "BOILER" - 5 @hot_flame 0.5
   burns 0xA252B7821AAB37D7 fire_a fires
   burns 0xA252B7821AAB37D7 fire_b fires
   burns 0xA252B7821AAB37D7 muzzle2 fires ahead 15
@@ -359,7 +334,7 @@ part flame_mech EXO45_PATRIOT_EXOSUIT
   scale Health.health 1.1
 call flame_mech_call EXO45_PATRIOT
   title "Furnace Exosuit"
-  about "A walking furnace. The left arm throws burning fuel, the right one melts armor with thermite lances. Neither reaches past 35 m. Past half heat the fuel burns harder, and a full boiler bursts: a ring of fire around it, and five seconds to cool."
+  about "A walking furnace. The left arm throws burning fuel, the right one melts armor with thermite lances. Neither reaches past 35 m. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
   code LUDDRR
   cooldown 540
   uses 2
@@ -395,11 +370,13 @@ blast twin_blast 267
   damage @twin_hurt
 round twin_shell 13
   hits @twin_blast
-strike rolling_salvo
-  stage 0.4 line 32 3 8 0.18 shell @twin_shell
+# The same shell without drag, so that its path can be worked out for each shot of a salvo.
+round salvo_shell 13
+  hits @twin_blast
+  set ProjectileSettings.drag 0
 part twin_cannon 0x1FA1F596769225C2
   named "M90-2"
-  volley H "ROLLING SALVO" @rolling_salvo 30 6
+  barrage H "ROLLING SALVO" 6 0.35 30 walk 7 round @salvo_shell
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
@@ -416,7 +393,7 @@ part siege_tank TD220_BASTION_MK_XVI
   feeds 7 12 0.5 12
 call siege_tank_call TD220_BASTION_MK_XVI
   title "Phalanx Siege Tank"
-  about "Both cannons fire at once, and H walks eight shells forward from where they point. The racks at its back hand ammo to anyone standing within 7 m, twelve times. It steers slowly."
+  about "Both cannons fire at once, and H fires six shells in turn, each landing 7 m further on. The racks at its back hand ammo to anyone standing within 7 m, twelve times. It steers slowly."
   code LRDDUU
   cooldown 720
   uses 1
@@ -471,15 +448,14 @@ blast arc_blast 176
   radius 4 9 13
 round arc_rocket 320
   hits @arc_blast
+  set ProjectileSettings.drag 0
   set ProjectileSettings.velocity 75
   set ProjectileSettings.gravity 1
   set ProjectileSettings.lifetime 14
   set ProjectileSettings.arming_distance 15
-strike hail
-  stage 0.2 scatter 2.5 0 3 0.12 shell @arc_rocket
 part rocket_boxes 0x1FA1F596769225C2
   named "MR-24"
-  volley H "HAILSTORM" @hail 14 10 locks 8 20 160
+  barrage H "HAILSTORM" 8 0.15 20 marks 20
   burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
   title "Rocket Boxes"
   twin 0.93 turns
@@ -499,7 +475,7 @@ part rocket_tank TD220_BASTION_MK_XVI
   set Turret.pitch_max 45
 call rocket_tank_call TD220_BASTION_MK_XVI
   title "Hailstorm Rocket Tank"
-  about "Point it at the enemy and up to eight are marked: H drops three rockets on each. Or fire the 24 in its boxes in an arc, over cover. The rockets do not arm within 15 m, and the armor is thin."
+  about "Point it at the enemy and up to eight are marked: H fires eight rockets at them. Or fire the 24 in its boxes in an arc, over cover. The rockets do not arm within 15 m, and the armor is thin."
   code LRULUR
   cooldown 720
   uses 1
@@ -507,12 +483,9 @@ call rocket_tank_call TD220_BASTION_MK_XVI
 
 # The land fortress: a Bastion with three manned guns on its decks, each a seat of its own, next to the four the tank has.
 # The left and right gun stand on the decks beside the turret, the rear one on the deck behind it.
-strike broadside
-  warn 2 "BROADSIDE"
-  stage 1.5 across 44 5 12 0.09 shell @he155
 part fortress_guns 0x1FA1F596769225C2
   named "M90-2"
-  volley H "BROADSIDE" @broadside 50 5
+  barrage H "BROADSIDE" 6 0.35 45 across 5 round @salvo_shell
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
@@ -568,7 +541,7 @@ part fortress TD220_BASTION_MK_XVI
   feeds 9 15 0.5 16
 call fortress_call TD220_BASTION_MK_XVI
   title "Land Fortress"
-  about "The heaviest thing on tracks, with places for seven: the tank's four and three manned guns on its decks. The gun on its bridge fights by itself, and H fires a broadside 44 m wide where the main guns point. It hands out ammo, barely turns, and there is one for each mission."
+  about "The heaviest thing on tracks, with places for seven: the tank's four and three manned guns on its decks. The gun on its bridge fights by itself, and H has the main guns fire six shells in a line 25 m wide. It hands out ammo, barely turns, and there is one for each mission."
   code LRDRDR
   cooldown 1200
   uses 1
@@ -639,9 +612,6 @@ blast hot_gatling_blast 361
   radius 1.2 2.6 3
 round hot_gatling 115
   hits @hot_gatling_blast
-strike gatling_vent
-  spares
-  stage 0 point 0 0 1 0 blast @vent_blast
 part gatling_ac MG206_HEAVY_MACHINE_GUN
   stance T "PLANT FEET" 0.3 hands
   named "AC-30"
@@ -654,7 +624,7 @@ part gatling_ac MG206_HEAVY_MACHINE_GUN
   set WeaponMagazine.starting_magazines 1
   set WeaponMagazine.max_magazines 2
   set WeaponMagazine.magazines_from_supply 1
-  heat 55 4 "BARRELS" @gatling_vent 3 @hot_gatling 0.5
+  heat 55 4 "BARRELS" - 3 @hot_gatling 0.5
   burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   burns 0x456B44947B0FB365 spin hot
   scale WeaponReload.duration 1.4
@@ -666,7 +636,7 @@ part gatling_ac_rack 0x0FD8B759412815DD
   set HellpodRack.slot1_item @gatling_ac
 call gatling_ac_call MG206_HEAVY_MACHINE_GUN
   title "Gatling Autocannon"
-  about "Autocannon rounds at 380 a minute. Past half heat they explode, and at the top the barrels burst and lock for three seconds. You stand still while it fires. T plants your feet for a fifth of the recoil. It holds 90, and you carry two spare belts at most."
+  about "Autocannon rounds at 380 a minute. Past half heat they explode, and at the top the barrels lock for three seconds. You stand still while it fires. T plants your feet for a fifth of the recoil. It holds 90, and you carry two spare belts at most."
   code LLRDUR
   cooldown 480
   needs MG206_HEAVY_MACHINE_GUN
@@ -679,21 +649,20 @@ hurt heavy_beam_hurt 327 1.35
 beam heavy_beam LAS5_SCYTHE
   damage @heavy_beam_hurt
   size 0.12 300
-blast trench_blast 63
-  damage 266
-  radius 2.5 4 5
-strike burning_trench
-  stage 0 line 24 1 11 0.07 blast @trench_blast
-strike laser_burst
+# Where the beam rests for a while it sets fire.
+hurt beam_fire_hurt 266 0.3
+blast beam_fire_blast 63
+  damage @beam_fire_hurt
+  radius 0.8 1.4 1.4
+strike beam_fire
   spares
-  stage 0 point 0 0 1 0 blast @trench_blast
+  stage 0 point 0 0 1 0 blast @beam_fire_blast
 part heavy_laser LAS98_LASER_CANNON
-  builds 3 2 "BEAM POWER" @laser_burst 3
-  volley T "BURN TRENCH" @burning_trench 20 5
-  burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
+  builds 3 1.5 "BEAM POWER" - 3 @beam_fire
+  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   named "LAS-198"
   title "Heavy Laser"
-  about "Press T to burn a trench of fire, 24 metres long, from where you point and away from you. Five uses, 20 seconds apart."
+  about "Hold the beam on one place: it gets stronger, and then the ground burns."
   beams @heavy_beam
   scale WeaponHeat.heat_per_second 2
   set WeaponHeat.starting 1
@@ -705,7 +674,7 @@ part heavy_laser_rack 0xFDE262593307CA2F
   set HellpodRack.slot1_item @heavy_laser
 call heavy_laser_call LAS98_LASER_CANNON
   title "Heavy Laser"
-  about "Nearly twice the damage of a Laser Cannon. Hold the beam and it climbs to double within 3 seconds, then it bursts and locks. T burns a trench of fire 24 metres long, five times. It overheats twice as fast and has only two heat sinks."
+  about "Nearly twice the damage of a Laser Cannon. Hold the beam and it climbs to half as much again within 3 seconds and sets the ground on fire where it rests, then it locks for three seconds. It overheats twice as fast and has only two heat sinks."
   code LLRLUD
   cooldown 480
   needs LAS98_LASER_CANNON
@@ -872,8 +841,8 @@ round hot_ac30 115
 part ac_nest 0x0E977C49DB7604F9
   named "E/AC-30"
   title "Autocannon Nest"
-  about "Keep firing for harder hits. At full heat it vents and locks for five seconds."
-  heat 32 6 "BARREL" @vent_burst 5 @hot_ac30 0.5
+  about "Keep firing for harder hits. At full heat it locks for five seconds."
+  heat 32 6 "BARREL" - 5 @hot_ac30 0.5
   burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
   set ProjectileWeapon.projectile @ac30
   set ProjectileWeapon.fire_rate.1 260
@@ -883,7 +852,7 @@ part ac_nest 0x0E977C49DB7604F9
   scale Turret.yaw_speed 0.55
 call ac_nest_call EMG101_HMG_EMPLACEMENT
   title "Autocannon Nest"
-  about "A manned autocannon with 240 rounds and thick armor. Half heat brings harder hits. Full heat vents around the gun and locks it for five seconds."
+  about "A manned autocannon with 240 rounds and thick armor. Half heat brings harder hits. Full heat locks it for five seconds."
   code LULRDU
   cooldown 300
   drops @ac_nest 0x73F8498BFFDCF415
@@ -894,11 +863,17 @@ blast mortar380_blast 94
   radius 5 10 15
 round mortar380_shell 346
   hits @mortar380_blast
-strike mortar_ring
-  stage 0 ring 9 0 6 0.2 shell @mortar380_shell
+# For the ring: slower and without drag, so that it comes down steeply where it should.
+round mortar_high_shell 346
+  hits @mortar380_blast
+  set ProjectileSettings.velocity 42
+  set ProjectileSettings.gravity 1
+  set ProjectileSettings.drag 0
+  set ProjectileSettings.lifetime 20
+  set ProjectileSettings.lifetime_variance 0
 part mortar380 AM12_MORTAR_SENTRY
   named "A/M-380"
-  volley auto "MORTAR RING" @mortar_ring 40 3 110
+  barrage auto "MORTAR RING" 6 0.8 40 ring 8 high round @mortar_high_shell
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   title "Heavy Mortar Sentry"
   set ProjectileWeapon.projectile @mortar380_shell
@@ -908,7 +883,7 @@ part mortar380 AM12_MORTAR_SENTRY
   scale Health.health 1.3
 call mortar380_call AM12_MORTAR_SENTRY
   title "Heavy Mortar Sentry"
-  about "380mm shells, one every 8 seconds, twelve in all. It also fires a six-shell ring around nearby groups, three times, at least 40 seconds apart."
+  about "380mm shells, one every 8 seconds, twelve in all. Where enemies stand together it fires six of them faster, in a ring around the group, at most every 40 seconds."
   code LULUDD
   cooldown 300
   drops @mortar380 0x73F8498BFFDCF415
