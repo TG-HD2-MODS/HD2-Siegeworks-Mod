@@ -4,13 +4,12 @@ heading "SUPER HEAVY" 40
 
 # What the arms, rounds and blasts below bring along: the Bastion's cannon and machine gun, the Patriot, the Emancipator, the
 # Autocannon, the Heavy Machine Gun, the Quasar, the rocket sentry, the 120mm, 380mm, napalm and precision strikes, the Recoilless
-# Rifle, the Grenade Launcher, the manned machine gun, the Anti-Materiel Rifle, the mortar sentry, the 500kg bomb and the extraction
-# Pelican with its chin gun.
+# Rifle, the Grenade Launcher, the manned machine gun, the Anti-Materiel Rifle, the mortar sentry and the 500kg bomb. The
+# dropship's call brings its own Pelican.
 holds 0x4B0DBC466E9DBCA1 0xA13286AE8FF3B593 0x22749A294788AF66 0xE72D3E9B05C3DB0B 0x54DC633A67BAA93D
 holds 0x6AD7CC21015A5F85 0x902C54AFB4ED396F 0xCF1ACDE501CCFA1B 0x11BBDF8CE39E5FC5
 holds 0x25B8CFF26C7C0112 0xFE3EF44300E4A1E2 0x96CEDF4706334C5F 0xDBAE525060F06D70 0x6CA87637EAEB5923 0x0089BBE3E284FCAA
 holds 0x68E80476C1C602F5 0xEA6967F8565A2D76 0x8C5A99A9A40D5B8D 0x9BC33B7058A2BD5A
-holds PACKAGE_PELICAN_GUNSHIP
 # The FLAM-40, for its fire and its sound.
 holds 0x784671F2B3A4DA79
 # The Guard Dog, for the shoulder gun's round, and the Liberator, for its flash and sound.
