@@ -14,6 +14,8 @@ holds 0x68E80476C1C602F5 0xEA6967F8565A2D76 0x8C5A99A9A40D5B8D 0x9BC33B7058A2BD5
 holds 0x784671F2B3A4DA79
 # The package that the models pieces wear wait for.
 models tg/super_heavy_gear/listed
+# The package of the game's deployable cover, for the Shield Wall.
+holds 0x083B528D1FD9174A
 # The Scorcher, for the plasma bolt, its flash and its sound.
 holds 0xC51F160470B34AE3
 # The Guard Dog, for the shoulder gun's round, and the Liberator, for its flash and sound.
@@ -939,15 +941,17 @@ call big_shield_call FX12_SHIELD_GENERATOR_RELAY
   drops @big_shield 0x73F8498BFFDCF415
 
 # Three panels in a shallow arc in front of the post, each 3 m wide, 0.4 m thick and 1.7 m high, and ammo behind them.
-# The game's own deployable cover, the wall of the Grenadier Battlement without its launcher, made bigger. Its shape and hitbox are the
-# game's, scaled together. Two ammo boxes on its back are the supply points.
-part shield_wall 0x29AE906EA485A7FA
+# The game's own wall, the cover of the Grenadier Battlement without its launcher, made bigger: its look and hitbox are the game's.
+# The relay that brings it down stays hidden inside it. Two ammo boxes on its back are the supply points.
+part shield_wall FX12_SHIELD_GENERATOR_RELAY
   named "FX-W3"
   title "Shield Wall"
-  set Unit.scale_min 1.4
+  set Shield.radius 0.3
   set HellpodPayload.lifetime 180
-  wears content/fac_helldivers/equipment/attachment/magazine/grenade_launcher_ammo_box - -1.3 -0.75 0.1 180 2
-  wears content/fac_helldivers/equipment/attachment/magazine/grenade_launcher_ammo_box - 1.3 -0.75 0.1 180 2
+  hide_base
+  wears content/fac_helldivers/hellpod/expandable_cover/expandable_cover ground 0 0 0 0 1.4
+  wears content/fac_helldivers/equipment/attachment/magazine/grenade_launcher_ammo_box ground -1.8 -1 0.15 180 2.8
+  wears content/fac_helldivers/equipment/attachment/magazine/grenade_launcher_ammo_box ground 1.8 -1 0.15 180 2.8
   feeds 3 20 0.5 6
 call shield_wall_call FX12_SHIELD_GENERATOR_RELAY
   title "Shield Wall"
