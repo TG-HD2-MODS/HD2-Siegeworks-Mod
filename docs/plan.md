@@ -15,9 +15,9 @@ All four are at step 1 and 2. What each still needs is in [the tests](in-game-te
 
 ## Siege Plates to-do
 
-The unfolding is being built now with a new backpack and shoulder gun. The paint and mask items are for later.
+The unfolding is being built now with a new backpack and shoulder gun. The mask item is for later.
 
-- Colors that match a Patriot Exosuit paint pattern.
+- Colors: the suit takes whatever Patriot Exosuit paint pattern is equipped (yellow accents stay painted).
 - A mask animation like the one the Iron Man mask has in Iron Man 2.
 - Unfolding: keep the back going on before the front. On the arms and legs, the back part goes on first and the front slides around it, if it can be done.
 - The suit-up as in Iron Man 2: the backpack shifts the pieces downward, and once the armor reaches the legs they wrap around, in a mechanical, logical way. It does not have to be fast.
