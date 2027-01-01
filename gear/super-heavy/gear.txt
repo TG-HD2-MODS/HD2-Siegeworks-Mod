@@ -1058,6 +1058,7 @@ part siege_plates LIFT850_JUMP_PACK
   watch gyaw gpitch gmuz @shoulder_round 660 50 180 300 worn burst 10 0.5
   burns flash gmuz volley AR23_LIBERATOR
   suit 2.5 1.2 MG206_HEAVY_MACHINE_GUN
+  suit_hides
   suit_piece back 0 chest
   suit_piece collar 1 chest
   suit_piece chest 2 chest
