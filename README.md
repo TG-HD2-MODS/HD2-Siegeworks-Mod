@@ -40,7 +40,6 @@ The framework has a repo of its own, [Siegeworks Framework](https://github.com/T
 ## Credits
 
 - Made by TG.
-- The solid walls in Siegeworks Framework come from the [Developer Section](https://github.com/riggs11/deck-crew-developer-section) by **Riggs**, its original author, and the **Deck Crew Modding Team**. This is a modified version, not the original. See [LICENSE](https://github.com/TG-HD2-MODS/HD2-Siegeworks-Framework/blob/main/LICENSE) and [NOTICE](https://github.com/TG-HD2-MODS/HD2-Siegeworks-Framework/blob/main/NOTICE).
 - How a mech leaves the ground was learned from [EXOLab](https://www.nexusmods.com/helldivers2/mods/18972).
 - The stencil lettering on the gear is Saira Stencil One by Omnibus-Type, under the [SIL Open Font License](art/gear/source/stencil-OFL.txt).
 - Runs on HellForge.
