@@ -12,6 +12,8 @@ holds 0x25B8CFF26C7C0112 0xFE3EF44300E4A1E2 0x96CEDF4706334C5F 0xDBAE525060F06D7
 holds 0x68E80476C1C602F5 0xEA6967F8565A2D76 0x8C5A99A9A40D5B8D 0x9BC33B7058A2BD5A
 # The FLAM-40, for its fire and its sound.
 holds 0x784671F2B3A4DA79
+# The Scorcher, for the plasma bolt, its flash and its sound.
+holds 0xC51F160470B34AE3
 # The Guard Dog, for the shoulder gun's round, and the Liberator, for its flash and sound.
 holds 0xBE6C260FADCB8719 0xDBD9381F9EA9788F
 
@@ -85,19 +87,19 @@ hurt ac30_hurt 202 0.9
 round ac30 115
   damage @ac30_hurt
 
-# A thermite lance: a bolt that is gone after 25 metres, melts armor and sets fire.
-hurt lance_hurt 227 0.35
-  set DamageInfo.armor_penetration.0 8
-  set DamageInfo.armor_penetration.1 8
-  set DamageInfo.armor_penetration.2 7
-  set DamageInfo.status_1_type STATUS_FIRE
-  set DamageInfo.status_1_strength 2
-round lance 133
-  damage @lance_hurt
-  set ProjectileSettings.impact_explosion 0
-  set ProjectileSettings.velocity 250
-  set ProjectileSettings.lifetime 0.1
-  set ProjectileSettings.gravity 0
+# A heavy plasma bolt: slow, and it bursts where it lands. A Scorcher's bolt, made for a mech arm.
+hurt plasma_hurt 56 2.5
+  set DamageInfo.armor_penetration.0 4
+  set DamageInfo.armor_penetration.1 4
+  set DamageInfo.armor_penetration.2 4
+hurt plasma_burst_hurt 306 1.5
+blast plasma_blast 155
+  damage @plasma_burst_hurt
+  radius 1 2.5 4
+round plasma 142
+  damage @plasma_hurt
+  hits @plasma_blast
+  set ProjectileSettings.velocity 160
 
 # ---------------------------------------------------------------- dropship
 
@@ -331,26 +333,30 @@ part flame_arm 0xE5F64DCC3BFE9DD1
   burns 0xA252B7821AAB37D7 fire_b fires
   burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 480
-part lance_arm 0x08F6089289C83D22
-  named "TL-2"
-  title "Twin Thermite Lances"
-  set ProjectileWeapon.projectile @lance
-  set ProjectileWeapon.fire_rate.1 420
-  twin 0.2 turns
-  burns 0xA252B7821AAB37D7 lance_a fires
-  burns 0xA252B7821AAB37D7 lance_b fires
-  set WeaponMagazine.capacity 700
+part plasma_arm 0x08F6089289C83D22
+  named "PL-9"
+  title "Plasma Cannon"
+  set ProjectileWeapon.projectile @plasma
+  set ProjectileWeapon.fire_rate.1 150
+  take ProjectileWeapon.muzzle_flash ENTITY_PLAS1_SCORCHER
+  take ProjectileWeapon.fire_single_audio_event ENTITY_PLAS1_SCORCHER
+  take ProjectileWeapon.fire_loop_start_audio_event ENTITY_PLAS1_SCORCHER
+  take ProjectileWeapon.fire_loop_stop_audio_event ENTITY_PLAS1_SCORCHER
+  set ProjectileWeapon.casing_effect 0
+  set ProjectileWeapon.casing_audio_event 0
+  set ProjectileWeapon.casing_impact_type 0
+  set WeaponMagazine.capacity 120
 part flame_mech EXO45_PATRIOT_EXOSUIT
   view 3 1 1.15
   named "EXO-66"
   title "Furnace Exosuit"
-  about "One arm throws burning fuel, the other melts armor."
+  about "One arm throws burning fuel, the other fires plasma."
   mount 0 @flame_arm
-  mount 1 @lance_arm
+  mount 1 @plasma_arm
   scale Health.health 1.1
 call flame_mech_call EXO45_PATRIOT
   title "Furnace Exosuit"
-  about "A walking furnace. The left arm throws burning fuel, the right one melts armor with thermite lances. Neither reaches past 35 m. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
+  about "A walking furnace. The left arm throws burning fuel, out to 15 m, and the right one fires heavy plasma bolts that burst where they land. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
   code LUDDRR
   cooldown 540
   uses 2
