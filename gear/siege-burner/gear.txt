@@ -1,4 +1,4 @@
-# The Siege Burner, a mod of its own for Siegeworks. Its blast copies the free NUX-223 Hellbomb's, its fires the napalm barrage's.
+# The Siege Burner, a mod of its own for Siegeworks Framework. Its blast copies the free NUX-223 Hellbomb's, its fires the napalm barrage's.
 heading "SUPER HEAVY" 40
 holds 0x681275AF9E93CB2C 0x96CEDF4706334C5F
 

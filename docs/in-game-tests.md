@@ -42,9 +42,11 @@ The log also has a `frame rate:` line for every 15 seconds aboard, with where th
 
 ## The gear, first test
 
-Separate from the ship. Siegeworks and Super Heavy Gear only.
+In notes from before 2027, "Siegeworks Build N" means the framework, and this mod was called Super Heavy Gear.
 
-New in Siegeworks Pre-Release Build 14 and Super Heavy Gear Pre-Release Build 16:
+Separate from the ship. Siegeworks Framework and Siegeworks only.
+
+New in Siegeworks Framework Pre-Release Build 14 and Siegeworks Pre-Release Build 16:
 
 - Bulwark: T digs it in. It must not walk or turn, and left click must fire its charges without a freeze.
 - Siege Plates: the new riveted armor. Nothing of your own armor should show at the back, the waist or the shoulders, also while aiming.
@@ -52,7 +54,7 @@ New in Siegeworks Pre-Release Build 14 and Super Heavy Gear Pre-Release Build 16
 - Hailstorm: can it be called in? The log should say `Extra tanks:` with `lists restored 1`.
 - Every gun's flash and sound, and only a puff of dust or steam where there used to be a whole smoke screen.
 
-New in Siegeworks Pre-Release Build 13 and Super Heavy Gear Pre-Release Build 15:
+New in Siegeworks Framework Pre-Release Build 13 and Siegeworks Pre-Release Build 15:
 
 - Siege Plates: put the pack on. It should unfold over the whole body within 2.5 seconds, back and chest first, helmet last, and every piece should then move with the body: walk, sprint, crouch, go prone, dive. Take it off: it folds back in just over a second.
 - Aim down the sights in first person with it on: no piece in the way.
@@ -62,7 +64,7 @@ New in Siegeworks Pre-Release Build 13 and Super Heavy Gear Pre-Release Build 15
 - Furnace: a stream of fire, from the arm.
 - In co-op: is the suit on a teammate closed on your screen too?
 
-New in Siegeworks Pre-Release Build 12 and Super Heavy Gear Pre-Release Build 14:
+New in Siegeworks Framework Pre-Release Build 12 and Siegeworks Pre-Release Build 14:
 
 - Grasshopper left arm (`burns ... picked N`): flame nozzle and 15 m stream effects burn only while firing swap 2 (FLAMETHROWER), not on autocannon or laser bolt, and stop when swapped away or blocked within 15 m.
 - Grasshopper left/right arms (`swap ... as` / `sounds`): Tank Cannon plays the Bastion cannon's sound, muzzle flash, casings and shockwave; Flamethrower plays the FLAM-40 loop start/stop sounds with no single shot, casings or muzzle flash.
@@ -72,7 +74,7 @@ New in Siegeworks Pre-Release Build 12 and Super Heavy Gear Pre-Release Build 14
 - Shoulder Tank Cannon (`steady` on a gun): crouching or going prone noticeably tightens spread and reduces recoil; standing restores them.
 - Gatling Autocannon (`stance ... hands`): pressing T braces feet while standing or crouching (cannot walk, spread and recoil drop to a fifth), and standing/bracing clears on jump, prone or holstering.
 
-Start here: the ways of playing, new in Siegeworks Pre-Release Build 11 and Super Heavy Gear Pre-Release Build 13. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
+Start here: the ways of playing, new in Siegeworks Framework Pre-Release Build 11 and Siegeworks Pre-Release Build 13. Anything that misbehaves can be switched off with a line in `%LOCALAPPDATA%\HellForgeSiegeworks\off.txt`: `word:view`, `word:watch`, `word:stance`, `word:volley`, `word:heat`, `word:slam` or `word:burns`.
 
 - Bulwark: do both arms shoot from their barrels, and can you see past the mech? T digs it in (it stops, the feet stakes go down, the view goes up). Then the roof gun fires by itself, 1 loads the 155mm charge, and H fires four of them one after the other.
 - Grasshopper: Space jumps, with flames only then. Coming down hard hits what is under it.
@@ -81,7 +83,7 @@ Start here: the ways of playing, new in Siegeworks Pre-Release Build 11 and Supe
 - Siege Gun: T changes the shell. Autocannon Nest: heat, as above. Heavy Mortar: does it lay a ring of six around a group? Ammo Hauler: T braces it, and its boxes go one by one. Heavy Laser: T burns a trench of fire where you point.
 - Is there one sound and one puff of smoke for a jump, a hard landing, digging in, a volley and a burst?
 
-First, the models, new in Siegeworks Pre-Release Build 5 and Super Heavy Gear Pre-Release Build 7. (Super Heavy Gear Build 5 never loaded: it asked for animations under names the game does not have.)
+First, the models, new in Siegeworks Framework Pre-Release Build 5 and Siegeworks Pre-Release Build 7. (Siegeworks Build 5 never loaded: it asked for animations under names the game does not have.)
 
 - Guns: is it our model, in the armory and in the hands? Do both hands sit on it, does aiming look over its rail, does the flash come from the tip of its barrel? Reload once: the box, drum and shells should move with the hands, and the Sawn-Off should break open.
 - Mechs: do the legs walk without sliding apart (the Bulwark has four), do the arms aim, does the flash come from the barrels? Do the miniguns spin, does the Grasshopper's drum turn when 1 or 2 is pressed, and do its flames show only while it jumps?
@@ -90,7 +92,7 @@ First, the models, new in Siegeworks Pre-Release Build 5 and Super Heavy Gear Pr
 - Emplacements: is the gunner in the seat with the hands on the grips? Mortar: does the tube tip and kick?
 - Packs: does the Ammo Hauler lose its outer boxes as well when it hands out ammo?
 
-1. Start the game, go to the ship and stop there. The log of Siegeworks should say how many things were added, with no `NOT` and no `REFUSED`. This one step tells the most: whatever HellForge refuses is named with its reason.
+1. Start the game, go to the ship and stop there. The log of Siegeworks Framework should say how many things were added, with no `NOT` and no `REFUSED`. This one step tells the most: whatever HellForge refuses is named with its reason.
 2. Is the heading SUPER HEAVY on the stratagem screen, and are the guns and grenades in the armory?
 3. A mission with the hand cannon, the cluster grenade, the shoulder tank cannon and the Spinal Lance. Do the magazines hold 4, do the bomblets scatter, does the line lie straight ahead of the throw?
 4. The Bulwark mech: does key 1 change the shell, does each round leave with the right blast, do the legs stop?
@@ -104,7 +106,7 @@ First, the models, new in Siegeworks Pre-Release Build 5 and Super Heavy Gear Pr
 
 HellForge refuses all new stratagems together if one of them copies something players cannot pick. If the whole heading is missing, the log names the reason, and `off.txt` leaves that one out.
 
-If the game closes at the start, leave pieces out with `off.txt` (see the Siegeworks README), mechs first.
+If the game closes at the start, leave pieces out with `off.txt` (see the Siegeworks Framework README), mechs first.
 
 ## Checks to make from the logs of that test
 

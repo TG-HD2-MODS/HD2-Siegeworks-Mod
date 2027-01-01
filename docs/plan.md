@@ -20,7 +20,7 @@ One overhaul with a wide variety of heavy gear, and a flagship that is to a Supe
 | Flagship inside | Works in the game: 16 rooms, 8 hellpod places, 4 working stations, hangar | The aircraft seen in the hangar; a use for the newer rooms |
 | Flagship outside | Finished hull model | Showing it in orbit, with the Super Destroyer gone |
 | Flagship strikes | Broadside, Siege Shell and Fire Curtain are written | Any run in the game; two more strikes |
-| Gear framework (Siegeworks) | Written, with checks outside the game | Any run in the game |
+| Gear framework (Siegeworks Framework) | Written, with checks outside the game | Any run in the game |
 | Heavy gear | 33 models in the game's style; all of it is written as gear | Any run in the game; the models in the game |
 
 ## The steps
@@ -54,8 +54,8 @@ The order is a proposal. Steps 1 and 2 don't depend on each other and run side b
 
 All of the gear. The first builds wore the look of what they are based on; Build 7 has our own models.
 
-- ✓ [Siegeworks](https://github.com/TG-HD2-MODS/HD2-Siegeworks-Framework), our framework for what HellForge has no call for
-- ✓ [Super Heavy Gear](../gear/super-heavy/README.md): 22 stratagems, eight guns and grenades and a booster, under a "Super Heavy" heading
+- ✓ [Siegeworks Framework](https://github.com/TG-HD2-MODS/HD2-Siegeworks-Framework), our framework for what HellForge has no call for
+- ✓ [Siegeworks](../gear/super-heavy/README.md): 22 stratagems, eight guns and grenades and a booster, under a "Super Heavy" heading
 - ✓ [Siege Burner](../gear/siege-burner/README.md), as a separate add-on
 - ✓ See that all of it is added and nothing is refused: 157 of 157 with Build 7 ([the test](in-game-tests.md#the-gear-first-test))
 - ○ Try it piece by piece and fix the numbers
@@ -72,7 +72,7 @@ All of the gear. The first builds wore the look of what they are based on; Build
 
 - ○ Find the ship seen in orbit and swap in the flagship's hull
 - ✓ Eagle One in the hangar, not seen in the game yet
-- ✓ The Spinal Lance and Final Protocol strikes (in Super Heavy Gear, so any ship can call them)
+- ✓ The Spinal Lance and Final Protocol strikes (in Siegeworks, so any ship can call them)
 - ○ Set the price and the name
 - ✓ The 16 rooms at finished quality, with lit screens, holograms and glass: Flagship Build 10 with Shipyard Build 7, flown at about 115 to 125 frames a second
 - ○ Give the newer rooms something to do
@@ -108,7 +108,7 @@ Written already, but the most likely to need another try:
 
 The numbers are first proposals, compared with the gear each is based on, and change after testing. Everything copies free gear, so nobody needs a warbond. The names link to pictures of the concept models.
 
-| Idea | How you get it | Made from | What Siegeworks adds | Drawback |
+| Idea | How you get it | Made from | What Siegeworks Framework adds | Drawback |
 |---|---|---|---|---|
 | [Howitzer mech](pictures/gear/mech_howitzer.jpg) | Mech, called down | Patriot with the Bastion's cannon for an arm and a heavy rotary | Three shells on key 1; its legs hold still for each shot | Can't walk while it fires |
 | Jump mech | Mech, called down | Emancipator with six weapons on two arms | Weapon swapping on 1 and 2, jets on Space | One load of ammo for three guns, a wait at each swap, thinner armor |
@@ -150,15 +150,15 @@ More that could follow: a slow siege frame for mechs, reactor heat for energy we
 
 | Roadblock | Way around it | How sure |
 |---|---|---|
-| A mech arm is one gun | The game asks which round an arm fires. Siegeworks answers with the picked one, holds back shots that come too soon and charges each round's price | Good: HellForge names both places in the game |
-| No call for jumping | Siegeworks writes the mech's speed and marks it as off the ground, as EXOLab does | Fair: EXOLab does it in game, ours hasn't run |
-| No sticky or delayed grenades | The grenade makes a tiny blast. Siegeworks sees it, finds the enemy next to it and sets the real one off later | Good |
-| No strikes with a shape or a clock | Siegeworks places each blast itself, on the host | Good: the parts are HellForge's own |
+| A mech arm is one gun | The game asks which round an arm fires. Siegeworks Framework answers with the picked one, holds back shots that come too soon and charges each round's price | Good: HellForge names both places in the game |
+| No call for jumping | Siegeworks Framework writes the mech's speed and marks it as off the ground, as EXOLab does | Fair: EXOLab does it in game, ours hasn't run |
+| No sticky or delayed grenades | The grenade makes a tiny blast. Siegeworks Framework sees it, finds the enemy next to it and sets the real one off later | Good |
+| No strikes with a shape or a clock | Siegeworks Framework places each blast itself, on the host | Good: the parts are HellForge's own |
 | No solid models | A hidden box from the Developer Section, stretched to size | Fair: it holds players. Whether it stops enemies and bullets is unknown |
 | No new armor sets | A stratagem brings plates to strap on, which lower the damage before it lands | Good |
-| No new seats | A manned gun has a seat of its own, so Siegeworks puts one on each empty mount of the vehicle | Fair: the game mounts a sentry on the Supply FRV the same way, but not yet a gun with a seat |
-| A tank's look can't be swapped by HellForge | Siegeworks can hang our models on a vehicle and hide its own | Fair: no gear uses it until the models are light enough |
-| Some guns take their magazine from a part the player picks | Siegeworks takes out what is too much | Good |
+| No new seats | A manned gun has a seat of its own, so Siegeworks Framework puts one on each empty mount of the vehicle | Fair: the game mounts a sentry on the Supply FRV the same way, but not yet a gun with a seat |
+| A tank's look can't be swapped by HellForge | Siegeworks Framework can hang our models on a vehicle and hide its own | Fair: no gear uses it until the models are light enough |
+| Some guns take their magazine from a part the player picks | Siegeworks Framework takes out what is too much | Good |
 | Room for six more kinds of mech in all mods | We use four, so two are left | Certain |
 
 ## The flagship
@@ -174,8 +174,8 @@ More that could follow: a slow siege frame for mechs, reactor heat for energy we
 | Flagship Broadside | 3 salvos of 10 heavy shells raking a line | 4-minute cooldown, wide spread | Written |
 | Siege Shell | One huge shell | 3-minute cooldown, 40 m shockwave | Written |
 | Fire Curtain | A wall of napalm across your throw | Blocks your own path too | Written |
-| Spinal Lance | The bow cannon carves a line of blasts | 2 uses, 3-second warm-up | Written, in Super Heavy Gear |
-| Final Protocol | A drilling missile and every gun aboard on one target | 1 use, 20-second warning | Written, in Super Heavy Gear |
+| Spinal Lance | The bow cannon carves a line of blasts | 2 uses, 3-second warm-up | Written, in Siegeworks |
+| Final Protocol | A drilling missile and every gun aboard on one target | 1 use, 20-second warning | Written, in Siegeworks |
 
 ## The Siege Burner
 
@@ -198,7 +198,7 @@ HellForge lets only owners of a premium item use what is built on it, and that l
 - **Launch and return scenes** are made for the normal ship and may look wrong from the flagship.
 - **The ship from outside** may turn out not to be swappable.
 - **Size:** how much the rooms cost in loading time and frame rate is unknown.
-- **Premium warbond items** are never a base, because HellForge shows what is built on them only to their owners. Siegeworks' `tools/gear.py` refuses them.
+- **Premium warbond items** are never a base, because HellForge shows what is built on them only to their owners. Siegeworks Framework's `tools/gear.py` refuses them.
 
 ## How the work is kept
 

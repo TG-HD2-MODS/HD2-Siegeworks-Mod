@@ -3,7 +3,7 @@
   "id": "tg.siege-burner",
   "name": "Siege Burner",
   "version": "0.1.0",
-  "description": "A called strike with a 60 m deadly radius that leaves a burning field. Needs the Siegeworks mod.",
+  "description": "A called strike with a 60 m deadly radius that leaves a burning field. Needs the Siegeworks Framework mod.",
   "gameplay": true,
   "requires": { "tg.siegeworks": { "minVersion": "0.1.0" } }
 }

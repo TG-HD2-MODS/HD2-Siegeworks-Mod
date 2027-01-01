@@ -1,10 +1,10 @@
-# Super Heavy Gear
+# Siegeworks
 
-Pre-Release Build 16
+Pre-Release Build 16. Called Super Heavy Gear until Build 15.
 
 Mechs, tanks, support weapons, emplacements, guns, grenades and strikes that hit harder than normal gear, and pay for it by being slow, heavy or short on ammo.
 
-**Requires [Siegeworks](https://github.com/TG-HD2-MODS/HD2-Siegeworks-Framework).** For HellForge 0.6.0-nightly.20261221. The gear loads in the game. The numbers are a first guess.
+**Requires [Siegeworks Framework](https://github.com/TG-HD2-MODS/HD2-Siegeworks-Framework).** For HellForge 0.6.0-nightly.20261221. The gear loads in the game. The numbers are a first guess.
 
 ## Stratagems
 
