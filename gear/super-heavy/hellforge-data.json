@@ -23,6 +23,178 @@
     ] },
     { "archives": ["7580e5ae368440ae"], "resources": [
       {"type": "unit", "copy": "0x4CE9EAB785A79B7B", "name": "tg.super-heavy-gear/cluster_grenade"}
-    ] }
+    ] },
+    {
+      "package": "tg/super_heavy_gear/mission_resources",
+      "load": "session",
+      "resources": [
+        {
+          "type": "particles",
+          "include": [
+            "0xEB2FDA73B05495F7",
+            "0xE611136B76052D87"
+          ]
+        },
+        {
+          "type": "material",
+          "include": [
+            "0xCBEFF2D901660FBB",
+            "0x1622BC876295AD8A",
+            "0xDA618D55A3450A30",
+            "0xC3D7E873819C59AA",
+            "0x4C954AB23D9252B9",
+            "0xAAE6D28D0F5FBC03",
+            "0xFB1830299604FB59",
+            "0xAAFF09988520EC6A",
+            "0x7ED43EC819A9DA83",
+            "0x228F6C8F03DF56DF",
+            "0xF69D0FA3398A858D",
+            "0x5990E5EFBCA8AE21",
+            "0x6B9F33361B025760",
+            "0x526378D834F1A99C",
+            "0x75F87AD2AE08E9C2",
+            "0xFD850756B9D8E26B",
+            "0x15BD52E8EC7F4585",
+            "0x84B327056BAF1C6D",
+            "0xFED308FCF78588BC",
+            "0x3BBB19367F3A3435",
+            "0x4282EEF6A1D60E07",
+            "0x47FCA629906E36EA"
+          ]
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x82722BB2346E0ADA",
+            "0x76BF00E58C18BFFA",
+            "0x1EB6E4F597D63362",
+            "0xC7EAB4E6F8545F4C",
+            "0x9663CB9F725507F4",
+            "0x217AA982D88F8D4D",
+            "0xB91C6AB49BC01F88",
+            "0x8B4B98A1186C7FC7",
+            "0x9C5191FB9EEA4BF7",
+            "0xF8B2508E99FB9F28",
+            "0x7DB10F0A89343DC7",
+            "0xCF0CC31B981786C9",
+            "0x58EAE351994A40A3",
+            "0xE21128CA48E27A13",
+            "0x17C4075F57E4211A",
+            "0xF37A4E756300AB32",
+            "0x1F85CB31C773ED61",
+            "0x7AC0A9CA7C966370",
+            "0x79588351561116CA",
+            "0xAADF7B26A0AA56B6",
+            "0xBFEFC8B1B381A00F",
+            "0xF4EF9BEF746C4944",
+            "0xA82E6CF51FA31C88",
+            "0x9F533A21F61273DA",
+            "0x0C8D332B3C5BF486",
+            "0x2ACDC8737B84C8FD",
+            "0x740EBFA236951541",
+            "0xCEC0E57B31CBFA44",
+            "0x7B3E68F1837B5730",
+            "0xD666F14EF56EEFA7",
+            "0xB20BBCC0F923D57D",
+            "0x9EC1A9B1FA90CB50",
+            "0xC3396D9CDAD1573D",
+            "0xD5ED357196AC96E7",
+            "0x18A4115A4F479985"
+          ]
+        },
+        {
+          "type": "wwise_bank",
+          "include": [
+            "0x0A8EB0B911B948B1"
+          ]
+        },
+        {
+          "type": "wwise_dep",
+          "include": [
+            "0x0A8EB0B911B948B1"
+          ]
+        },
+        {
+          "type": "wwise_stream",
+          "include": [
+            "0x86D0DE27E1CABCD6",
+            "0x81398AADF765EA9C",
+            "0xEA8B900E51112F47",
+            "0x45DF5EC937C471CB",
+            "0xEEBD44FE0094CC7C",
+            "0x7C0648CB04AB2FEC",
+            "0xB0A0F6790232711D",
+            "0x3B558F29C9188EFB",
+            "0x727DE5618214DC66",
+            "0x426256CE9C4B2E2C",
+            "0x2CA6E69B235B3C8A",
+            "0xC7A493274D59D1C2",
+            "0xE5CCDE781CCB427F",
+            "0x4ECEBCE3436A4FCB",
+            "0x199AC04E6FF0AEDF",
+            "0x8E539CD4A29567C5",
+            "0x21D16CDEAFA5E7C0",
+            "0x45D3B1645D892C9C"
+          ]
+        },
+        {
+          "type": "bones",
+          "include": [
+            "0x29AE906EA485A7FA",
+            "0xB98F2B3D1BDE24B0"
+          ]
+        },
+        {
+          "type": "physics",
+          "include": [
+            "0x29AE906EA485A7FA",
+            "0x5207AEE5F447A3E4"
+          ]
+        },
+        {
+          "type": "state_machine",
+          "include": [
+            "0x29AE906EA485A7FA",
+            "0x5207AEE5F447A3E4"
+          ]
+        },
+        {
+          "type": "unit",
+          "include": [
+            "0x29AE906EA485A7FA",
+            "0x5207AEE5F447A3E4"
+          ]
+        },
+        {
+          "type": "animation",
+          "include": [
+            "0x11AED4D0300B322E",
+            "0xFF1C389B6FA26DD5",
+            "0x3B3FC02726CF3BEE",
+            "0x967E107A0487B24E",
+            "0x5D3ACB735CDA7828",
+            "0x7F5603D7F2BDA0A9",
+            "0xF00C9E099D0D5765",
+            "0x4346770CD1825B78",
+            "0x9438818CA48D95C6",
+            "0x8A0EB3CA59809938",
+            "0x33810A9FC63DA885",
+            "0xB2FC5129BDA68970",
+            "0x86D9A11CB1762A3C",
+            "0xD62DDE16E6255910",
+            "0xAB01422BD87EC6B7",
+            "0x3E98996C8F7143E2",
+            "0x2915A5C6423E8869",
+            "0x5845014761E819C1",
+            "0x659525275D7CE403",
+            "0xDF18764E0AF13EC1",
+            "0x014579CB2C36AC49",
+            "0x2F82D2C1E5A56AED",
+            "0x2E29F58CDACEBC87",
+            "0xDA29AA2FB3E79D3A"
+          ]
+        }
+      ]
+    }
   ]
 }
