@@ -349,6 +349,8 @@ part flame_arm 0xE5F64DCC3BFE9DD1
   burns 0xA252B7821AAB37D7 muzzle2 fires
   burns 0xA252B7821AAB37D7 fire_a fires
   burns 0xA252B7821AAB37D7 fire_b fires
+  burns 0xA252B7821AAB37D7 fire_c fires
+  burns 0xA252B7821AAB37D7 fire_d fires
   burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 480
 part plasma_arm 0x08F6089289C83D22
