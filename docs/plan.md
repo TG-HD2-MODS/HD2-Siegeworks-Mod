@@ -19,6 +19,7 @@ Collected for later, not being built yet.
 
 - Colors that match a Patriot Exosuit paint pattern.
 - A mask animation like the one the Iron Man mask has in Iron Man 2.
+- Unfolding: keep the back going on before the front. On the arms and legs, the back part goes on first and the front slides around it, if it can be done.
 
 ## The goal
 
