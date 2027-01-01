@@ -484,6 +484,7 @@ part rocket_boxes 0x1FA1F596769225C2
   set WeaponMagazine.capacity 24
   set WeaponData.horizontal_spread 30
   set WeaponData.vertical_spread 20
+  set Turret.pitch_max 45
 part rocket_tank TD220_BASTION_MK_XVI
   view 4 1.5 1.15
   named "TD-24"
@@ -492,7 +493,6 @@ part rocket_tank TD220_BASTION_MK_XVI
   mount 0 @rocket_boxes
   mount 1 @tank_mg
   scale Health.health 0.7
-  set Turret.pitch_max 45
 call rocket_tank_call TD220_BASTION_MK_XVI
   title "Hailstorm Rocket Tank"
   about "Point it at the enemy and up to eight are marked: H fires eight rockets at them. Or fire the 24 in its boxes in an arc, over cover. The rockets do not arm within 15 m, and the armor is thin."
@@ -848,8 +848,7 @@ part siege_gun 0x0E977C49DB7604F9
   set WeaponMagazine.capacity 15
   set WeaponMagazine.starting_magazines 0
   scale Health.health 1.2
-  scale Turret.yaw_speed 0.4
-  scale Turret.pitch_speed 0.5
+  scale WeaponData.ergonomics 0.45
 call siege_gun_call EMG101_HMG_EMPLACEMENT
   title "Siege Gun"
   about "A manned gun that fires 120mm shells. T switches to armor piercing at two rounds per shot. Fifteen rounds in all."
@@ -871,7 +870,7 @@ part ac_nest 0x0E977C49DB7604F9
   set WeaponMagazine.capacity 240
   scale Health.health 1.6
   set Health.armor 4
-  scale Turret.yaw_speed 0.55
+  scale WeaponData.ergonomics 0.6
 call ac_nest_call EMG101_HMG_EMPLACEMENT
   title "Autocannon Nest"
   about "A manned autocannon with 240 rounds and thick armor. Half heat brings harder hits. Full heat locks it for five seconds."

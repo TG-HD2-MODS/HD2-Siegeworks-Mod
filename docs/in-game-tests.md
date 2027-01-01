@@ -8,6 +8,11 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
+For the next builds:
+
+- Hailstorm: its boxes should tip up to 45 degrees. With no enemy marked, the HUD says `HAILSTORM: AIM AT AN ENEMY`.
+- Siege Gun and Autocannon Nest: do they turn slower than the game's HMG Emplacement? It is set through the gun's handling (`WeaponData.ergonomics`), and nobody has seen yet whether an emplacement follows it.
+
 New in Siegeworks Framework Pre-Release Build 14 and Siegeworks Pre-Release Build 16:
 
 - Bulwark: T digs it in. It must not walk or turn, and left click must fire its charges without a freeze.
