@@ -14,8 +14,6 @@ holds 0x68E80476C1C602F5 0xEA6967F8565A2D76 0x8C5A99A9A40D5B8D 0x9BC33B7058A2BD5
 holds 0x784671F2B3A4DA79
 # The package that the models pieces wear wait for.
 models tg/super_heavy_gear/listed
-# The package of the game's deployable cover, for the Shield Wall.
-holds 0x083B528D1FD9174A
 # The Quasar Cannon, for the shape of the plasma bolt.
 holds 0xCF1ACDE501CCFA1B
 # The Scorcher, for the plasma bolt, its flash and its sound.
@@ -962,6 +960,8 @@ part shield_wall FX12_SHIELD_GENERATOR_RELAY
   wears content/fac_helldivers/equipment/attachment/magazine/grenade_launcher_ammo_box ground 1.8 -1 0.15 180 2.8
   feeds 3 20 0.5 6
 call shield_wall_call FX12_SHIELD_GENERATOR_RELAY
+  # The Grenadier Battlement: its package holds the wall's model, and this has the game load it.
+  needs 0x93D3C05C
   title "Shield Wall"
   about "A solid wall to stand behind for three minutes, with ammo on its back. It blocks your way too."
   code LUDLRU
