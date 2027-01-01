@@ -329,7 +329,6 @@ part flame_arm 0xE5F64DCC3BFE9DD1
   heat 72 7 "BOILER" - 5 @hot_flame 0.5
   burns 0xA252B7821AAB37D7 fire_a fires
   burns 0xA252B7821AAB37D7 fire_b fires
-  burns 0xA252B7821AAB37D7 muzzle2 fires ahead 15
   burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 480
 part lance_arm 0x08F6089289C83D22
@@ -479,6 +478,11 @@ part rocket_boxes 0x1FA1F596769225C2
   title "Rocket Boxes"
   twin 0.93 turns
   set ProjectileWeapon.projectile @arc_rocket
+  # a rocket's launch, not the cannon's fireball in front of the sight
+  take ProjectileWeapon.muzzle_flash 0x37079568DC86E9C6
+  take ProjectileWeapon.fire_single_audio_event 0x37079568DC86E9C6
+  take ProjectileWeapon.casing_effect 0x37079568DC86E9C6
+  take ProjectileWeapon.shockwave_type 0x37079568DC86E9C6
   set ProjectileWeapon.fire_rate.1 90
   set WeaponMagazine.capacity 24
   set WeaponData.horizontal_spread 30
@@ -494,7 +498,7 @@ part rocket_tank TD220_BASTION_MK_XVI
   scale Health.health 0.7
 call rocket_tank_call TD220_BASTION_MK_XVI
   title "Hailstorm Rocket Tank"
-  about "Point it at the enemy and up to eight are marked: H fires eight rockets at them. Or fire the 24 in its boxes in an arc, over cover. The rockets do not arm within 15 m, and the armor is thin."
+  about "Point it at the enemy and up to eight are marked: H fires eight rockets at them, or where you aim with nothing marked. Or fire the 24 in its boxes in an arc, over cover. The rockets do not arm within 15 m, and the armor is thin."
   code LRULUR
   cooldown 720
   uses 1

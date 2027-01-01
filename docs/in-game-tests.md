@@ -8,9 +8,12 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
-For the next builds:
+New in Siegeworks Framework Pre-Release Build 15 and Siegeworks Pre-Release Build 17:
 
-- Hailstorm: its boxes should tip up to 45 degrees. With no enemy marked, the HUD says `HAILSTORM: AIM AT AN ENEMY`.
+- Hailstorm: its boxes should tip up to 45 degrees. H without marks fires eight rockets around the point it aims at, and the HUD says `[H] HAILSTORM  WHERE YOU AIM`. Its flash is a rocket's and no longer hides the target.
+- Bulwark: dug in, it must not twitch while you look around, and it must not jump when it stands up. T from a few angles.
+- Furnace: one stream of fire, without a second piece of flame ahead of it, that stays in line with the arm while it turns. It is done by starting the flame again in the new direction: does the stream look whole while you sweep?
+- Siege Plates: brighter armor. The log tells what it kept off (`took`) and what the shoulder gun aims at.
 - Siege Gun and Autocannon Nest: do they turn slower than the game's HMG Emplacement? It is set through the gun's handling (`WeaponData.ergonomics`), and nobody has seen yet whether an emplacement follows it.
 
 New in Siegeworks Framework Pre-Release Build 14 and Siegeworks Pre-Release Build 16:

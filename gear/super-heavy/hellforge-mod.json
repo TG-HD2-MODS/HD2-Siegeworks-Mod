@@ -2,8 +2,8 @@
   "format": 1,
   "id": "tg.super-heavy-gear",
   "name": "Siegeworks",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "description": "Mechs, tanks, support weapons, emplacements, guns, grenades and strikes that hit harder than normal gear and pay for it. Needs the Siegeworks Framework mod.",
   "gameplay": true,
-  "requires": { "tg.siegeworks": { "minVersion": "0.14.0" } }
+  "requires": { "tg.siegeworks": { "minVersion": "0.15.0" } }
 }

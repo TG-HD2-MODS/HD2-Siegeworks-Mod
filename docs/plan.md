@@ -2,6 +2,17 @@
 
 Updated 2027-01-01. ✓ done, ▶ under way, ○ to do.
 
+## First: four showcase pieces ▶
+
+The Siege Plates, the Bulwark, the Hailstorm and the Furnace get finished before anything is added to the rest of the gear. Each goes through these steps, in this order:
+
+1. Works every time
+2. Feels right: aim, damage and movement as if Arrowhead had made it
+3. Looks alive: real animations, sounds and effects
+4. Works in co-op, checked before a release
+
+All four are at step 1 and 2. What each still needs is in [the tests](in-game-tests.md).
+
 ## The goal
 
 One overhaul with a wide variety of heavy gear. The ships that go with it, the Flagship first, are a mod of their own with a plan of their own: [Fleetworks](https://github.com/TG-HD2-MODS/HD2-Fleetworks-Mod).
@@ -14,8 +25,8 @@ One overhaul with a wide variety of heavy gear. The ships that go with it, the F
 
 | Part | Done | Not yet |
 |---|---|---|
-| Gear framework (Siegeworks Framework) | Runs in the game | Build 14's fixes seen in the game |
-| Heavy gear | 33 models in the game's style, all written as gear; the models and most of the gear seen in the game | The Hailstorm, and a full test of every piece |
+| Gear framework (Siegeworks Framework) | Runs in the game | Build 15's fixes seen in the game |
+| Heavy gear | 33 models in the game's style, all written as gear; the models and most of the gear seen in the game | A full test of every piece |
 
 ## The steps
 
