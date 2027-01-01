@@ -14,10 +14,8 @@ holds 0x68E80476C1C602F5 0xEA6967F8565A2D76 0x8C5A99A9A40D5B8D 0x9BC33B7058A2BD5
 holds 0x784671F2B3A4DA79
 # The package that the models pieces wear wait for.
 models tg/super_heavy_gear/listed
-# The Quasar Cannon, for the shape of the plasma bolt.
+# The Laser Cannon, which the plasma arm's beam is built on.
 holds 0xCF1ACDE501CCFA1B
-# The Scorcher, for the plasma bolt, its flash and its sound.
-holds 0xC51F160470B34AE3
 # The Guard Dog, for the shoulder gun's round, and the Liberator, for its flash and sound.
 holds 0xBE6C260FADCB8719 0xDBD9381F9EA9788F
 
@@ -91,23 +89,11 @@ hurt ac30_hurt 202 0.9
 round ac30 115
   damage @ac30_hurt
 
-# A great plasma bolt, charged first, with the damage of a Recoilless Rifle rocket. Shaped like a Quasar Cannon's shot.
-hurt plasma_hurt 228 1.0
-hurt plasma_burst_hurt 306 2.0
-blast plasma_blast 155
-  damage @plasma_burst_hurt
-  radius 1.5 3 5
-round plasma 133
-  damage @plasma_hurt
-  hits @plasma_blast
-  set ProjectileSettings.velocity 180
-# What leaves the cannon while it charges: nothing to see and nothing it can do.
-round charge_tick 13
-  damage @blank_hurt
-  set ProjectileSettings.spawn_effect 0
-  set ProjectileSettings.flight_effect 0
-  set ProjectileSettings.velocity 1
-  set ProjectileSettings.lifetime 0.01
+# The plasma arm's beam: the Illuminate Harvester's eye beam, at half its damage (1400 would outclass everything).
+hurt plasma_beam_hurt 534 0.5
+beam plasma_beam 12
+  own_row
+  damage @plasma_beam_hurt
 
 # ---------------------------------------------------------------- dropship
 
@@ -343,23 +329,17 @@ part flame_arm 0xE5F64DCC3BFE9DD1
   burns 0xA252B7821AAB37D7 fire_d fires
   burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 480
-part plasma_arm 0x08F6089289C83D22
+part plasma_arm LAS98_LASER_CANNON
   named "PL-9"
   title "Plasma Cannon"
-  set ProjectileWeapon.projectile @plasma
-  set ProjectileWeapon.fire_rate.1 600
-  charge 2.0 @charge_tick
-  set ProjectileWeapon.muzzle_flash 0
-  set ProjectileWeapon.fire_single_audio_event 0
-  set ProjectileWeapon.fire_loop_start_audio_event 0
-  set ProjectileWeapon.fire_loop_stop_audio_event 0
-  set ProjectileWeapon.casing_effect 0
-  set ProjectileWeapon.casing_audio_event 0
-  set ProjectileWeapon.casing_impact_type 0
-  set ProjectileWeapon.shockwave_type 0
-  burns flash muzzle2 volley ENTITY_PLAS1_SCORCHER
-  burns 0xABE4078E2C548590 - volley ENTITY_PLAS1_SCORCHER
-  set WeaponMagazine.capacity 20
+  aims_as 0x08F6089289C83D22
+  beams @plasma_beam
+  beam_from muzzle2
+  bare
+  set WeaponHeat.heat_per_shot 0
+  set WeaponHeat.heat_per_second 0
+  set WeaponHeat.charge_gain_per_second 50
+  burns 0xE611136B76052D87 muzzle2 charging
 part flame_mech EXO45_PATRIOT_EXOSUIT
   view 3 1 1.15
   named "EXO-66"
@@ -370,7 +350,7 @@ part flame_mech EXO45_PATRIOT_EXOSUIT
   scale Health.health 1.1
 call flame_mech_call EXO45_PATRIOT
   title "Furnace Exosuit"
-  about "A walking furnace. The left arm throws a wide spray of burning fuel for crowds, and the right one charges for two seconds and throws one great plasma bolt that hits like a Recoilless Rifle. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
+  about "A walking furnace. The left arm throws a wide spray of burning fuel for crowds, and the right one burns a steady Harvester beam into whatever needs to die first. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
   code LUDDRR
   cooldown 540
   uses 2

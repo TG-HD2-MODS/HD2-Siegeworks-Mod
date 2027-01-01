@@ -39,7 +39,7 @@ New in Siegeworks Framework Pre-Release Build 13 and Siegeworks Pre-Release Buil
 - Furnace: a stream of fire, from the arm.
 - Shield Wall: calling it must not crash. The wall is the game's own cover at 1.4 times the size and appears about a second after the pod lands. Can you walk right up to it without invisible walls, does it stop bullets where you see it, and do the two ammo boxes show and hand out ammo?
 - Furnace left arm: a wide fan of flames with no bullets or tracers flying out of it, reaching as far as the game's own default, and hurting what the flames touch.
-- Furnace right arm: holding fire, does the glow gather at the muzzle, and does one great bolt leave after about two seconds? Does it hit as hard as a Recoilless Rifle (a Charger, a Hulk), and does the shot count drop by one a bolt?
+- Furnace right arm: holding fire, does a Harvester beam leave the muzzle and follow the aim, with a glow before it? Is the beam visible on a mission without Illuminate?
 - In co-op: is the suit on a teammate closed on your screen too?
 
 New in Siegeworks Framework Pre-Release Build 12 and Siegeworks Pre-Release Build 14:
