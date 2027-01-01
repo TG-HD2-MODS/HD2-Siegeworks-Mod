@@ -16,6 +16,8 @@ holds 0x784671F2B3A4DA79
 models tg/super_heavy_gear/listed
 # The package of the game's deployable cover, for the Shield Wall.
 holds 0x083B528D1FD9174A
+# The Quasar Cannon, for the shape of the plasma bolt.
+holds 0xCF1ACDE501CCFA1B
 # The Scorcher, for the plasma bolt, its flash and its sound.
 holds 0xC51F160470B34AE3
 # The Guard Dog, for the shoulder gun's round, and the Liberator, for its flash and sound.
@@ -91,19 +93,23 @@ hurt ac30_hurt 202 0.9
 round ac30 115
   damage @ac30_hurt
 
-# A heavy plasma bolt: slow, and it bursts where it lands. A Scorcher's bolt, made for a mech arm.
-hurt plasma_hurt 56 2.5
-  set DamageInfo.armor_penetration.0 4
-  set DamageInfo.armor_penetration.1 4
-  set DamageInfo.armor_penetration.2 4
-hurt plasma_burst_hurt 306 1.5
+# A great plasma bolt, charged first, with the damage of a Recoilless Rifle rocket. Shaped like a Quasar Cannon's shot.
+hurt plasma_hurt 228 1.0
+hurt plasma_burst_hurt 306 2.0
 blast plasma_blast 155
   damage @plasma_burst_hurt
-  radius 1 2.5 4
-round plasma 142
+  radius 1.5 3 5
+round plasma 133
   damage @plasma_hurt
   hits @plasma_blast
-  set ProjectileSettings.velocity 160
+  set ProjectileSettings.velocity 180
+# What leaves the cannon while it charges: nothing to see and nothing it can do.
+round charge_tick 13
+  damage @blank_hurt
+  set ProjectileSettings.spawn_effect 0
+  set ProjectileSettings.flight_effect 0
+  set ProjectileSettings.velocity 1
+  set ProjectileSettings.lifetime 0.01
 
 # ---------------------------------------------------------------- dropship
 
@@ -192,14 +198,18 @@ round flame 337
   set ProjectileSettings.velocity 60
   set ProjectileSettings.drag 0
   set ProjectileSettings.gravity 0.15
-  set ProjectileSettings.lifetime 0.58
+  set ProjectileSettings.lifetime 0.25
+  set ProjectileSettings.spawn_effect 0
+  set ProjectileSettings.flight_effect 0
 round hot_flame 337
   damage @hot_flame_hurt
   set ProjectileSettings.pellet_count 6
   set ProjectileSettings.velocity 60
   set ProjectileSettings.drag 0
   set ProjectileSettings.gravity 0.15
-  set ProjectileSettings.lifetime 0.58
+  set ProjectileSettings.lifetime 0.25
+  set ProjectileSettings.spawn_effect 0
+  set ProjectileSettings.flight_effect 0
 hurt jump_cannon_hurt 643 0.55
 blast jump_cannon_blast 267
   damage @jump_cannon_hurt
@@ -345,15 +355,19 @@ part plasma_arm 0x08F6089289C83D22
   named "PL-9"
   title "Plasma Cannon"
   set ProjectileWeapon.projectile @plasma
-  set ProjectileWeapon.fire_rate.1 150
-  take ProjectileWeapon.muzzle_flash ENTITY_PLAS1_SCORCHER
-  take ProjectileWeapon.fire_single_audio_event ENTITY_PLAS1_SCORCHER
-  take ProjectileWeapon.fire_loop_start_audio_event ENTITY_PLAS1_SCORCHER
-  take ProjectileWeapon.fire_loop_stop_audio_event ENTITY_PLAS1_SCORCHER
+  set ProjectileWeapon.fire_rate.1 600
+  charge 2.0 @charge_tick
+  set ProjectileWeapon.muzzle_flash 0
+  set ProjectileWeapon.fire_single_audio_event 0
+  set ProjectileWeapon.fire_loop_start_audio_event 0
+  set ProjectileWeapon.fire_loop_stop_audio_event 0
   set ProjectileWeapon.casing_effect 0
   set ProjectileWeapon.casing_audio_event 0
   set ProjectileWeapon.casing_impact_type 0
-  set WeaponMagazine.capacity 120
+  set ProjectileWeapon.shockwave_type 0
+  burns flash muzzle2 volley ENTITY_PLAS1_SCORCHER
+  burns 0xABE4078E2C548590 - volley ENTITY_PLAS1_SCORCHER
+  set WeaponMagazine.capacity 20
 part flame_mech EXO45_PATRIOT_EXOSUIT
   view 3 1 1.15
   named "EXO-66"
@@ -364,7 +378,7 @@ part flame_mech EXO45_PATRIOT_EXOSUIT
   scale Health.health 1.1
 call flame_mech_call EXO45_PATRIOT
   title "Furnace Exosuit"
-  about "A walking furnace. The left arm throws a wide spray of burning fuel for crowds, out to 15 m, and the right one fires heavy plasma bolts that burst where they land. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
+  about "A walking furnace. The left arm throws a wide spray of burning fuel for crowds, out to 15 m, and the right one charges for two seconds and throws one great plasma bolt that hits like a Recoilless Rifle. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
   code LUDDRR
   cooldown 540
   uses 2
