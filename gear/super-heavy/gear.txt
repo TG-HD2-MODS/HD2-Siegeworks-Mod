@@ -58,6 +58,22 @@ round siege155 13
   set ProjectileSettings.lifetime 16
   set ProjectileSettings.lifetime_variance 0
   title "155mm siege charge"
+# What the howitzer's own trigger fires while it is dug in: nothing but the flash, the sound and the kick. The siege charge is thrown with it.
+hurt blank_hurt 205
+  set DamageInfo.standard_damage 0
+  set DamageInfo.durable_damage 0
+  set DamageInfo.demolition 0
+  set DamageInfo.stagger 0
+  set DamageInfo.push_force 0
+round blank 13
+  damage @blank_hurt
+  set ProjectileSettings.impact_explosion 0
+  set ProjectileSettings.expiry_explosion 0
+  set ProjectileSettings.spawn_effect 0
+  set ProjectileSettings.flight_effect 0
+  set ProjectileSettings.velocity 1
+  set ProjectileSettings.lifetime 0.02
+  set ProjectileSettings.lifetime_variance 0
 
 # The heavy machine cannon's slug: slower to fire than the Patriot's gun, and it goes through more.
 hurt slug_hurt 205 1.15
@@ -128,7 +144,7 @@ part howitzer_gun 0xE5F64DCC3BFE9DD1
   swap "155MM FIRE" @fire155 3 1
   swap_key 1 1.5
   dug_swap "155MM SIEGE CHARGE" @siege155
-  dug_arc 1.5 65
+  dug_arc 1.5 65 @blank
   barrage H "RAPID FIRE" 4 0.7 25 spot 4 dug high
   burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
   burns flash muzzle volley 0x1FA1F596769225C2
