@@ -37,6 +37,7 @@ New in Siegeworks Framework Pre-Release Build 13 and Siegeworks Pre-Release Buil
 - Its shoulder gun: up once the suit is closed, bursts of four at enemies within 35 metres by itself, with a flash and a sound. It folds down for a jump and while prone. `SHOULDER GUN 240` counts down.
 - Bulwark, Siege Tank, Hailstorm, Land Fortress (H) and the Heavy Mortar: every shot of the salvo leaves a barrel with a flash, and uses up a round of the gun.
 - Furnace: a stream of fire, from the arm.
+- Furnace left arm: is the fire a wide fan to the sides, in flames and in what it hits?
 - Furnace right arm: heavy plasma bolts that burst where they land, with a Scorcher's flash and sound. Do the bolts leave the cannon, and does the burst feel right for its size?
 - In co-op: is the suit on a teammate closed on your screen too?
 
