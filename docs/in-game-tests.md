@@ -8,7 +8,7 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
-New in Siegeworks Framework Pre-Release Build 16 and Siegeworks Pre-Release Build 18:
+New in Siegeworks Framework Pre-Release Build 17 and Siegeworks Pre-Release Build 19:
 
 - Siege Plates: armor rebuilt from the game's own heavy armor parts. Does your worn armor show through anywhere, also with arms raised and crouched? Is the steel too dark or too bright?
 - Shield Wall and anything else with solid walls: they still stop you and enemies, and go when the gear does.

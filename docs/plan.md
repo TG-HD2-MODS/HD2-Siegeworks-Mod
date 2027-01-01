@@ -13,6 +13,13 @@ The Siege Plates, the Bulwark, the Hailstorm and the Furnace get finished before
 
 All four are at step 1 and 2. What each still needs is in [the tests](in-game-tests.md).
 
+## Siege Plates to-do
+
+Collected for later, not being built yet.
+
+- Colors that match a Patriot Exosuit paint pattern.
+- A mask animation like the one the Iron Man mask has in Iron Man 2.
+
 ## The goal
 
 One overhaul with a wide variety of heavy gear. The ships that go with it, the Flagship first, are a mod of their own with a plan of their own: [Fleetworks](https://github.com/TG-HD2-MODS/HD2-Fleetworks-Mod).
