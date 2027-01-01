@@ -14,8 +14,8 @@ One overhaul with a wide variety of heavy gear. The ships that go with it, the F
 
 | Part | Done | Not yet |
 |---|---|---|
-| Gear framework (Siegeworks Framework) | Written, with checks outside the game | Any run in the game |
-| Heavy gear | 33 models in the game's style; all of it is written as gear | Any run in the game; the models in the game |
+| Gear framework (Siegeworks Framework) | Runs in the game | Build 14's fixes seen in the game |
+| Heavy gear | 33 models in the game's style, all written as gear; the models and most of the gear seen in the game | The Hailstorm, and a full test of every piece |
 
 ## The steps
 
