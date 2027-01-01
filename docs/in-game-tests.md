@@ -8,6 +8,11 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
+New in Siegeworks Framework Pre-Release Build 16 and Siegeworks Pre-Release Build 18:
+
+- Siege Plates: armor rebuilt from the game's own heavy armor parts. Does your worn armor show through anywhere, also with arms raised and crouched? Is the steel too dark or too bright?
+- Shield Wall and anything else with solid walls: they still stop you and enemies, and go when the gear does.
+
 New in Siegeworks Framework Pre-Release Build 15 and Siegeworks Pre-Release Build 17:
 
 - Hailstorm: its boxes should tip up to 45 degrees. H without marks fires eight rockets around the point it aims at, and the HUD says `[H] HAILSTORM  WHERE YOU AIM`. Its flash is a rocket's and no longer hides the target.
