@@ -13,10 +13,8 @@ holds 0x68E80476C1C602F5 0xEA6967F8565A2D76 0x8C5A99A9A40D5B8D 0x9BC33B7058A2BD5
 holds PACKAGE_PELICAN_GUNSHIP
 # The FLAM-40, for its fire and its sound.
 holds 0x784671F2B3A4DA79
-# The Liberator, for the shoulder gun's round, flash and sound.
-holds 0xDBD9381F9EA9788F
-# The smoke that hot barrels give off.
-holds 0x23BB68BD2E366FDF
+# The Guard Dog, for the shoulder gun's round, and the Liberator, for its flash and sound.
+holds 0xBE6C260FADCB8719 0xDBD9381F9EA9788F
 
 # ---------------------------------------------------------------- shells and rounds more than one thing fires
 
@@ -146,7 +144,7 @@ part howitzer_gun 0xE5F64DCC3BFE9DD1
   dug_swap "155MM SIEGE CHARGE" @siege155
   dug_arc 1.5 65 @blank
   barrage H "RAPID FIRE" 4 0.7 25 spot 4 dug high
-  burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
+  burns 0xABE4078E2C548590 - volley 0x1FA1F596769225C2
   burns flash muzzle volley 0x1FA1F596769225C2
   brace 1.6
 part heavy_rotary 0x08F6089289C83D22
@@ -159,7 +157,7 @@ part howitzer_mech EXO45_PATRIOT_EXOSUIT
   view 4.5 1.8 1.25
   view_dug 7.5 4 1.35
   stance T "DIG IN" 1.4
-  burns 0x456B44947B0FB365 - dig 0x1FA1F596769225C2
+  burns 0xABE4078E2C548590 - dig 0x1FA1F596769225C2
   digs stake_1 0 0 -0.8
   digs stake_2 0 0 -0.8
   digs stake_3 0 0 -0.8
@@ -240,7 +238,7 @@ strike slam_landing
 part jump_mech EXO45_PATRIOT_EXOSUIT
   view 3.5 1.4 1.2
   slam @slam_landing 8 5
-  burns 0x456B44947B0FB365 - slam 0x1FA1F596769225C2
+  burns 0xABE4078E2C548590 - slam 0x1FA1F596769225C2
   burns 0x1D5B667C928CAC38 jet_l jets
   burns 0x1D5B667C928CAC38 jet_r jets
   named "EXO-90"
@@ -249,7 +247,7 @@ part jump_mech EXO45_PATRIOT_EXOSUIT
   mount 0 @jump_left
   mount 1 @jump_right
   jump 7 7 2 16
-  burns 0x456B44947B0FB365 - jump 0xE5F64DCC3BFE9DD1
+  burns 0xABE4078E2C548590 - jump 0xE5F64DCC3BFE9DD1
   scale Health.health 0.8
 call jump_mech_call EXO45_PATRIOT
   title "Grasshopper Exosuit"
@@ -280,8 +278,8 @@ part minigun_left 0xE5F64DCC3BFE9DD1
   scale WeaponData.horizontal_spread 1.4
   scale WeaponData.vertical_spread 1.4
   heat 150 5 "BARRELS" - 4 @hot_slug 0.4
-  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
-  burns 0x456B44947B0FB365 spin hot
+  burns 0xB9C8818A8663B7E0 spin vent 0xE5F64DCC3BFE9DD1
+  burns 0xB9C8818A8663B7E0 spin hot
   brace 0.25
 part minigun_right 0x08F6089289C83D22
   named "M12"
@@ -293,8 +291,8 @@ part minigun_right 0x08F6089289C83D22
   scale WeaponData.horizontal_spread 1.4
   scale WeaponData.vertical_spread 1.4
   heat 150 5 "BARRELS" - 4 @hot_slug 0.4
-  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
-  burns 0x456B44947B0FB365 spin hot
+  burns 0xB9C8818A8663B7E0 spin vent 0xE5F64DCC3BFE9DD1
+  burns 0xB9C8818A8663B7E0 spin hot
   brace 0.25
 part minigun_mech EXO45_PATRIOT_EXOSUIT
   view 3 1 1.15
@@ -333,7 +331,7 @@ part flame_arm 0xE5F64DCC3BFE9DD1
   burns 0xA252B7821AAB37D7 fire_a fires
   burns 0xA252B7821AAB37D7 fire_b fires
   burns 0xA252B7821AAB37D7 muzzle2 fires ahead 15
-  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
+  burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 480
 part lance_arm 0x08F6089289C83D22
   named "TL-2"
@@ -397,7 +395,7 @@ round salvo_shell 13
 part twin_cannon 0x1FA1F596769225C2
   named "M90-2"
   barrage H "ROLLING SALVO" 6 0.35 30 walk 7 round @salvo_shell
-  burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
+  burns 0xABE4078E2C548590 - volley 0x1FA1F596769225C2
   burns flash muzzle volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
@@ -444,7 +442,7 @@ part giant_gun 0x1FA1F596769225C2
   scale WeaponReload.duration 1.8
 part heavy_bastion TD220_BASTION_MK_XVI
   stance T "LOCK TRACKS" 1.8
-  burns 0x456B44947B0FB365 - dig 0x1FA1F596769225C2
+  burns 0xABE4078E2C548590 - dig 0x1FA1F596769225C2
   view_dug 6 3.5 1.3
   view 3 1 1.15
   named "TD-660"
@@ -477,7 +475,7 @@ round arc_rocket 320
 part rocket_boxes 0x1FA1F596769225C2
   named "MR-24"
   barrage H "HAILSTORM" 8 0.15 20 marks 20
-  burns 0x456B44947B0FB365 - volley 0xE5F64DCC3BFE9DD1
+  burns 0xABE4078E2C548590 - volley 0xE5F64DCC3BFE9DD1
   burns flash muzzle volley 0xE5F64DCC3BFE9DD1
   title "Rocket Boxes"
   twin 0.93 turns
@@ -508,7 +506,7 @@ call rocket_tank_call TD220_BASTION_MK_XVI
 part fortress_guns 0x1FA1F596769225C2
   named "M90-2"
   barrage H "BROADSIDE" 6 0.35 45 across 5 round @salvo_shell
-  burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
+  burns 0xABE4078E2C548590 - volley 0x1FA1F596769225C2
   burns flash muzzle volley 0x1FA1F596769225C2
   title "Twin 90mm Cannons"
   set ProjectileWeapon.projectile @twin_shell
@@ -649,8 +647,8 @@ part gatling_ac MG206_HEAVY_MACHINE_GUN
   set WeaponMagazine.max_magazines 2
   set WeaponMagazine.magazines_from_supply 1
   heat 55 4 "BARRELS" - 3 @hot_gatling 0.5
-  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
-  burns 0x456B44947B0FB365 spin hot
+  burns 0xB9C8818A8663B7E0 spin vent 0xE5F64DCC3BFE9DD1
+  burns 0xB9C8818A8663B7E0 spin hot
   scale WeaponReload.duration 1.4
   scale WeaponData.ergonomics 0.5
   scale WeaponData.recoil_climb_vertical 1.7
@@ -683,7 +681,7 @@ strike beam_fire
   stage 0 point 0 0 1 0 blast @beam_fire_blast
 part heavy_laser LAS98_LASER_CANNON
   builds 3 1.5 "BEAM POWER" - 3 @beam_fire
-  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
+  burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
   named "LAS-198"
   title "Heavy Laser"
   about "Hold the beam on one place: it gets stronger, and then the ground burns."
@@ -867,7 +865,7 @@ part ac_nest 0x0E977C49DB7604F9
   title "Autocannon Nest"
   about "Keep firing for harder hits. At full heat it locks for five seconds."
   heat 32 6 "BARREL" - 5 @hot_ac30 0.5
-  burns 0x456B44947B0FB365 - vent 0xE5F64DCC3BFE9DD1
+  burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
   set ProjectileWeapon.projectile @ac30
   set ProjectileWeapon.fire_rate.1 260
   set WeaponMagazine.capacity 240
@@ -898,7 +896,7 @@ round mortar_high_shell 346
 part mortar380 AM12_MORTAR_SENTRY
   named "A/M-380"
   barrage auto "MORTAR RING" 6 0.8 40 ring 8 high round @mortar_high_shell
-  burns 0x456B44947B0FB365 - volley 0x1FA1F596769225C2
+  burns 0xABE4078E2C548590 - volley 0x1FA1F596769225C2
   burns flash muzzle volley 0x1FA1F596769225C2
   title "Heavy Mortar Sentry"
   set ProjectileWeapon.projectile @mortar380_shell
@@ -1037,7 +1035,10 @@ call ammo_hauler_call B1_SUPPLY_PACK
 
 # A pack that closes around the whole body. Its base is the Jump Pack: the jump is the game's own, with weaker thrust. A jump's height
 # goes with the square of its speed, so 0.63 of the speed leaves 0.4 of the height.
-round shoulder_round 276
+# The Guard Dog's own round, the Liberator Penetrator's: through medium armor, a third harder.
+hurt watch_hurt 105 1.33
+round shoulder_round 7
+  damage @watch_hurt
 part siege_plates LIFT850_JUMP_PACK
   named "SA-100"
   title "Siege Plates"
@@ -1046,7 +1047,7 @@ part siege_plates LIFT850_JUMP_PACK
   scale Jumppack.sustain_thrust 0.63
   armor 0.67
   slow 0.88
-  watch gyaw gpitch gmuz @shoulder_round 420 35 100 240 worn burst 4 1.2
+  watch gyaw gpitch gmuz @shoulder_round 660 50 180 300 worn burst 10 0.5
   burns flash gmuz volley AR23_LIBERATOR
   suit 2.5 1.2 MG206_HEAVY_MACHINE_GUN
   suit_piece back 0 chest
@@ -1079,7 +1080,7 @@ part siege_plates_rack 0x61353DF120F27732
   set HellpodRack.slot1_item @siege_plates
 call siege_plates_call LIFT850_JUMP_PACK
   title "Siege Plates"
-  about "A backpack that unfolds into armor over your whole body. A third less damage gets through. The gun on its shoulder fires at enemies by itself while you stand on the ground, and its jump pack has 60% less lift than the usual one. You sprint a little slower."
+  about "A backpack that unfolds into armor over your whole body. A third less damage gets through. The gun on its shoulder fires by itself at enemies on every side while you stand on the ground, and its jump pack has 60% less lift than the usual one. You sprint a little slower."
   code LLULRU
   cooldown 480
   needs LIFT850_JUMP_PACK

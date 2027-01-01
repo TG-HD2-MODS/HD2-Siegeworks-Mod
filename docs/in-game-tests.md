@@ -44,6 +44,14 @@ The log also has a `frame rate:` line for every 15 seconds aboard, with where th
 
 Separate from the ship. Siegeworks and Super Heavy Gear only.
 
+New in Siegeworks Pre-Release Build 14 and Super Heavy Gear Pre-Release Build 16:
+
+- Bulwark: T digs it in. It must not walk or turn, and left click must fire its charges without a freeze.
+- Siege Plates: the new riveted armor. Nothing of your own armor should show at the back, the waist or the shoulders, also while aiming.
+- Its shoulder gun: shoots at enemies on every side, at the upper body and not between the legs of a walker, and leaves alone what it can't hurt, such as a Factory Strider.
+- Hailstorm: can it be called in? The log should say `Extra tanks:` with `lists restored 1`.
+- Every gun's flash and sound, and only a puff of dust or steam where there used to be a whole smoke screen.
+
 New in Siegeworks Pre-Release Build 13 and Super Heavy Gear Pre-Release Build 15:
 
 - Siege Plates: put the pack on. It should unfold over the whole body within 2.5 seconds, back and chest first, helmet last, and every piece should then move with the body: walk, sprint, crouch, go prone, dive. Take it off: it folds back in just over a second.
