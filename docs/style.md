@@ -13,10 +13,4 @@ The game's own Super Earth equipment comes first. Every piece should look like s
 
 `art/gear/source/` makes the current concept models. `art/gear/source-earlier-look/` makes the first 16 in the earlier look, which is kept as a fallback. Pictures of both are in `docs/pictures/`.
 
-## Flagship
-
-- Cool steel, not the gear's darker paint. The same plating from stern to prongs, with no visible join.
-- A wide bow that ends in two prongs, like the Super Destroyer's, with a bulky bow gun between them that moves up and down.
-- Big cannons on top, few small guns. The cannons for the heavier orbitals hang under the front half only.
-- The bridge and the lit decks hang underneath, so hellpods drop straight out and the bridge looks at the planet.
-- Menus match the game's own Ship Management.
+The look of the ships is in [Fleetworks](https://github.com/TG-HD2-MODS/HD2-Fleetworks-Mod/blob/main/docs/style.md).

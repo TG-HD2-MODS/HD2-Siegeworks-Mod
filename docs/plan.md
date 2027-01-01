@@ -1,45 +1,27 @@
 # Plan of action
 
-Updated 2026-12-25. ✓ done, ▶ under way, ○ to do.
+Updated 2027-01-01. ✓ done, ▶ under way, ○ to do.
 
 ## The goal
 
-One overhaul with a wide variety of heavy gear, and a flagship that is to a Super Destroyer what the Executor is to an Imperial Star Destroyer.
+One overhaul with a wide variety of heavy gear. The ships that go with it, the Flagship first, are a mod of their own with a plan of their own: [Fleetworks](https://github.com/TG-HD2-MODS/HD2-Fleetworks-Mod).
 
 - **Strong with drawbacks.** Everything hits harder than normal gear, and is slow, heavy or short on ammo. The normal gear is untouched.
 - **All 33 pieces of gear stay in.** What HellForge can't do, our own framework does or works around. No new enemies.
 - **It looks like Super Earth made it.** See [the look](style.md).
-- **The new ship replaces the Super Destroyer completely.** The end goal is that nothing of the old ship is left: not under the new one, not on the map, not from outside.
-- **More ships later.** The ship menu takes new ships as add-ons, without new code.
 
 ## Where it stands
 
 | Part | Done | Not yet |
 |---|---|---|
-| Ship menu (Shipyard) | Works in the game: menu, swapping, stations, the way back | A mission from the ship and back |
-| Flagship inside | Works in the game: 16 rooms, 8 hellpod places, 4 working stations, hangar | The aircraft seen in the hangar; a use for the newer rooms |
-| Flagship outside | Finished hull model | Showing it in orbit, with the Super Destroyer gone |
-| Flagship strikes | Broadside, Siege Shell and Fire Curtain are written | Any run in the game; two more strikes |
 | Gear framework (Siegeworks Framework) | Written, with checks outside the game | Any run in the game |
 | Heavy gear | 33 models in the game's style; all of it is written as gear | Any run in the game; the models in the game |
 
 ## The steps
 
-The order is a proposal. Steps 1 and 2 don't depend on each other and run side by side.
+The order is a proposal.
 
-### 1. Prove the ship swap in the game ▶
-
-- ✓ Shipyard Build 3, Drill Hall Build 3 and Flagship Build 8, all three seen working in the game on 2026-12-25
-- ✓ Shipyard Build 4 and Flagship Build 9: the Pelican's model asked of the game, Eagle One, the newest hull on the preview and the shop card
-- ✓ Shipyard Build 5: the galactic map opened from a new ship no longer goes to the old bridge. Opened three times in the game without errors
-- ▶ Shipyard Build 8 and Flagship Build 11: a war table of the Flagship's own, 2.4 times as large, with the planet's hologram and the galactic map over it. Written and checked outside the game, not seen in it yet
-- ✓ Fly both ships: menu, solid floor, stations, going back
-- ○ The three aircraft in the hangar ([the test](in-game-tests.md))
-- ○ A mission from the Flagship and back, with its three strikes
-
-**Done when** a mission can be launched from the Flagship and brings you back aboard. Everything else about the ship builds on this. Rooms added by code hold up, so the ship's level doesn't have to be edited.
-
-### 2. Finished gear models ▶
+### 1. Finished gear models ▶
 
 - ✓ Concept models of the first ideas
 - ✓ Work out the style from the game's own models
@@ -48,9 +30,9 @@ The order is a proposal. Steps 1 and 2 don't depend on each other and run side b
 - ○ Changes after looking at all 33
 - ✓ Bring each one down to a triangle count the game can carry, with the game's own paint material
 
-**Done when** the first three are approved. The rest follow in the order of steps 3 to 5.
+**Done when** the first three are approved. The rest follow in the order of the steps below.
 
-### 3. First gear build ▶
+### 2. First gear build ▶
 
 All of the gear. The first builds wore the look of what they are based on; Build 7 has our own models.
 
@@ -68,28 +50,7 @@ All of the gear. The first builds wore the look of what they are based on; Build
 
 **Done when** each one is fun, strong and clearly pays for its strength.
 
-### 4. Finish the flagship ○
-
-- ○ Find the ship seen in orbit and swap in the flagship's hull
-- ✓ Eagle One in the hangar, not seen in the game yet
-- ✓ The Spinal Lance and Final Protocol strikes (in Siegeworks, so any ship can call them)
-- ○ Set the price and the name
-- ✓ The 16 rooms at finished quality, with lit screens, holograms and glass: Flagship Build 10 with Shipyard Build 7, flown at about 115 to 125 frames a second
-- ○ Give the newer rooms something to do
-- ○ Two-player test: the host's ship, moved stations, late joiners
-
-### The end goal: replace the Super Destroyer completely ○
-
-Today a new ship stands 480 m above the old one, which is still there. The way to be rid of it, to be proven one piece at a time:
-
-- ▶ Take what is seen of the old ship out of sight. Shipyard Build 5 does it while the galactic map is open, which is the first proof
-- ○ Put the new ship where the old one is, war table on war table, so the galactic map, the launch and every other scene with a fixed camera fit without a workaround
-- ○ Get rid of what stops the player on the old ship. It may not follow when the ship is moved
-- ○ The new hull in orbit in place of the old one (step 4)
-- ○ The game's own hellpods and launch scene in the new bay
-- ○ A way back to the Super Destroyer in the ship menu without loading the ship again
-
-### 5. The hard gear, after the first test ○
+### 3. The hard gear, after the first test ○
 
 Written already, but the most likely to need another try:
 
@@ -98,7 +59,7 @@ Written already, but the most likely to need another try:
 - ○ Heavy dropship, shield wall, sticking bombs
 - ○ A "Super Heavy Ordnance" warbond page once there is enough to fill it
 
-### 6. Release ○
+### 4. Release ○
 
 - ○ Balance pass over everything together
 - ○ Co-op test
@@ -140,7 +101,7 @@ The numbers are first proposals, compared with the gear each is based on, and ch
 | [Bigger shield](pictures/gear/shield_relay.jpg) | Stratagem | Shield Generator Relay | - | Half the lifetime |
 | [Solid shield wall](pictures/gear/shield_wall.jpg) | Stratagem | Shield Generator Relay, small dome | Three solid boxes, ammo behind them | Blocks your way too |
 | [Siege Burner](pictures/gear/siege_burner.jpg) | Stratagem, own add-on | The Hellbomb's blast and the napalm barrage's fires | The timer, the rings of fire, the burning field | 2 uses, 12 seconds to run |
-| [Full broadside](pictures/gear/broadside.jpg) | Flagship strike | Heavy shells raking a line | Part of the Flagship | Wide spread |
+| [Full broadside](pictures/gear/broadside.jpg) | Flagship strike | Heavy shells raking a line | Part of the [Flagship](https://github.com/TG-HD2-MODS/HD2-Fleetworks-Mod) | Wide spread |
 | [Spinal cannon](pictures/gear/spinal.jpg) | Stratagem | A run of blasts and fires, 150 m long | The timer and the line. The beam itself isn't drawn yet | 2 uses |
 | [Final Protocol](pictures/gear/final_protocol.jpg) | Stratagem | A drilling missile's blast and two rings of shells | The timer, and a countdown for everyone | 1 use, 20 seconds of warning |
 
@@ -161,43 +122,16 @@ More that could follow: a slow siege frame for mechs, reactor heat for energy we
 | Some guns take their magazine from a part the player picks | Siegeworks Framework takes out what is too much | Good |
 | Room for six more kinds of mech in all mods | We use four, so two are left | Certain |
 
-## The flagship
-
-- **Size:** 3,600 m long, about 21 times a Super Destroyer by the wikis' 170 m. The real size still has to be measured in the game.
-- **Rooms:** bridge, concourse, armory, engineering, barracks, trophy hall, briefing hall, war council, firing range, cryo and medical bay, stratagem workshop, broadcast studio, hellpod bay, hangar and two gun decks. [Map of the decks](pictures/flagship/decks/map.jpg).
-- **Hangar:** the Pelican, Eagle One, the Buzzard (needs the [Buzzard Port](https://github.com/TG-HD2-MODS/HD2-Buzzard-Port-Mod) mod) and one free place.
-- **Hellpods:** eight places. The game takes four players; more needs a separate mod on everyone's PC.
-- **How it is swapped in:** the rooms are added by code above the normal ship, which stays as it is, so no restart should be needed.
-
-| Strike | What it does | Drawback | Status |
-|---|---|---|---|
-| Flagship Broadside | 3 salvos of 10 heavy shells raking a line | 4-minute cooldown, wide spread | Written |
-| Siege Shell | One huge shell | 3-minute cooldown, 40 m shockwave | Written |
-| Fire Curtain | A wall of napalm across your throw | Blocks your own path too | Written |
-| Spinal Lance | The bow cannon carves a line of blasts | 2 uses, 3-second warm-up | Written, in Siegeworks |
-| Final Protocol | A drilling missile and every gun aboard on one target | 1 use, 20-second warning | Written, in Siegeworks |
-
 ## The Siege Burner
 
 A bigger take on the Stone Burner: 60 m deadly radius instead of 40, 20 seconds of burning ground instead of 11.5, and 2 uses a mission. HellForge's game version doesn't have the Stone Burner, so the blast starts from the Hellbomb and the burning field is our own code. For now it is called like an orbital; the remote comes later. Its look and sound should be read from each player's own Steam copy; those files still have to be found.
 
 HellForge lets only owners of a premium item use what is built on it, and that lock covers a whole mod. So the Siege Burner is a separate add-on, and the rest stays open to everyone.
 
-## Open decisions
-
-| Decision | Now | Needed by |
-|---|---|---|
-| The flagship's price | 200 medals and 60 super samples, a placeholder | Step 4, before anyone buys it for real |
-| The flagship's name | "SES Super Earth" on the hull, a placeholder | Step 4 |
-| Who can use the flagship's strikes | Anyone who bought them, from any ship | Step 4 |
-
 ## Known limits and risks
 
 - **Extra seats:** manned guns on a moving tank are something the game never does itself. The first test shows whether the gunner rides along.
 - **Mechs:** the game has room for 6 more mech types, and we use 4.
-- **Launch and return scenes** are made for the normal ship and may look wrong from the flagship.
-- **The ship from outside** may turn out not to be swappable.
-- **Size:** how much the rooms cost in loading time and frame rate is unknown.
 - **Premium warbond items** are never a base, because HellForge shows what is built on them only to their owners. Siegeworks Framework's `tools/gear.py` refuses them.
 
 ## How the work is kept
