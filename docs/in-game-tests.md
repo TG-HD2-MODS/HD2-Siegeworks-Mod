@@ -38,7 +38,7 @@ New in Siegeworks Framework Pre-Release Build 13 and Siegeworks Pre-Release Buil
 - Bulwark, Siege Tank, Hailstorm, Land Fortress (H) and the Heavy Mortar: every shot of the salvo leaves a barrel with a flash, and uses up a round of the gun.
 - Furnace: a stream of fire, from the arm.
 - Shield Wall: calling it must not crash. The wall is the game's own cover at 1.4 times the size and appears about a second after the pod lands. Can you walk right up to it without invisible walls, does it stop bullets where you see it, and do the two ammo boxes show and hand out ammo?
-- Furnace left arm: a wide fan of flames with no bullets or tracers flying out of it, reaching about 15 m, and hurting what the flames touch.
+- Furnace left arm: a wide fan of flames with no bullets or tracers flying out of it, reaching as far as the game's own default, and hurting what the flames touch.
 - Furnace right arm: holding fire, does the glow gather at the muzzle, and does one great bolt leave after about two seconds? Does it hit as hard as a Recoilless Rifle (a Charger, a Hulk), and does the shot count drop by one a bolt?
 - In co-op: is the suit on a teammate closed on your screen too?
 

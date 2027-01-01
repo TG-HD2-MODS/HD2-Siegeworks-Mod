@@ -195,19 +195,11 @@ hurt hot_flame_hurt 14 0.65
 round flame 337
   damage @flame_hurt
   set ProjectileSettings.pellet_count 6
-  set ProjectileSettings.velocity 60
-  set ProjectileSettings.drag 0
-  set ProjectileSettings.gravity 0.15
-  set ProjectileSettings.lifetime 0.25
   set ProjectileSettings.spawn_effect 0
   set ProjectileSettings.flight_effect 0
 round hot_flame 337
   damage @hot_flame_hurt
   set ProjectileSettings.pellet_count 6
-  set ProjectileSettings.velocity 60
-  set ProjectileSettings.drag 0
-  set ProjectileSettings.gravity 0.15
-  set ProjectileSettings.lifetime 0.25
   set ProjectileSettings.spawn_effect 0
   set ProjectileSettings.flight_effect 0
 hurt jump_cannon_hurt 643 0.55
@@ -380,7 +372,7 @@ part flame_mech EXO45_PATRIOT_EXOSUIT
   scale Health.health 1.1
 call flame_mech_call EXO45_PATRIOT
   title "Furnace Exosuit"
-  about "A walking furnace. The left arm throws a wide spray of burning fuel for crowds, out to 15 m, and the right one charges for two seconds and throws one great plasma bolt that hits like a Recoilless Rifle. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
+  about "A walking furnace. The left arm throws a wide spray of burning fuel for crowds, and the right one charges for two seconds and throws one great plasma bolt that hits like a Recoilless Rifle. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
   code LUDDRR
   cooldown 540
   uses 2
