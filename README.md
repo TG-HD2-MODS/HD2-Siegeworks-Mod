@@ -1,3 +1,8 @@
+> [!CAUTION]
+> # PLEASE ASK ME BEFORE USING THIS OR ANY OF ITS CODE
+> ## THE MODS ARE UNFINISHED AND CONSTANTLY CHANGING
+> ## ALSO, PLEASE DON'T STEAL ANYTHING WITHOUT PERMISSION OR CREDIT
+
 # Siegeworks
 
 Heavy weapons, vehicles and stratagems for Helldivers 2, on HellForge. Everything new hits harder than normal gear and pays for it by being slow, heavy or short on ammo. The normal gear stays as it is.
