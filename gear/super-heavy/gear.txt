@@ -1057,6 +1057,10 @@ part siege_plates LIFT850_JUMP_PACK
   suit 9 3 MG206_HEAVY_MACHINE_GUN
   suit_hides
   suit_paths
+  # The pack itself is a piece: worn, it rides on the chest with the gun arm, and the jet nozzles go along.
+  suit_piece carry 0 chest
+  suit_drags carry fx_thruster_l
+  suit_drags carry fx_thruster_r
   suit_piece boot_r_back 0 r_foot
   suit_piece boot_l_back 0 l_foot
   suit_piece boot_r_front 1 r_foot
