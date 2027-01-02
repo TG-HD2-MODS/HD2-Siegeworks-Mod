@@ -1064,6 +1064,8 @@ part siege_plates LIFT850_JUMP_PACK
   burns flash gmuz volley AR23_LIBERATOR
   suit 9 3 MG206_HEAVY_MACHINE_GUN
   suit_hides
+  # Held guns clear the chest: both shoulders a little further forward while the suit is on.
+  suit_reach 0.04
   suit_paths
   # The pack itself is a piece: worn, it rides on the chest with the gun arm, and the jet nozzles go along.
   suit_piece carry 0 chest
