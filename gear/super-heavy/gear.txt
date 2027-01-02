@@ -297,6 +297,14 @@ call minigun_mech_call EXO45_PATRIOT
   drops @minigun_mech @cargo_dropship
 
 # The furnace. Burning fuel pellets fly inside its nozzle and 15 m flame effects, with the FLAM-40 loop sound. Past half heat they burn harder, and a full boiler locks.
+# The flame's damage: the B/FLAM-80 Cremator's own record (heavy armor penetration), 19 times over, once a quarter
+# second into each enemy in the fire. The Cremator does 225 a second in hits of 3; this is 228.
+hurt sear_hurt 17 19
+round sear 337
+  damage @sear_hurt
+  set ProjectileSettings.pellet_count 1
+  set ProjectileSettings.spawn_effect 0
+  set ProjectileSettings.flight_effect 0
 part flame_arm 0x39AB99895147A3BF
   named "F-155"
   title "Fuel Thrower"
@@ -312,7 +320,7 @@ part flame_arm 0x39AB99895147A3BF
   burns 0xA252B7821AAB37D7 fire_c fires
   burns 0xA252B7821AAB37D7 fire_d fires
   # The stream of a flamethrower on a mech burns the ground but nobody standing in it, so the framework sets them alight.
-  sears muzzle2 18 20 40
+  sears muzzle2 18 20 40 @sear
   burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
 part plasma_arm LAS98_LASER_CANNON
   named "PL-9"
