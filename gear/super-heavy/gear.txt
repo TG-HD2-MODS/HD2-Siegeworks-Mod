@@ -1062,6 +1062,8 @@ part siege_plates LIFT850_JUMP_PACK
   folds garm1 -171.5
   folds garm2 93.5
   folds gpitch 180
+  # 75 rounds to a magazine: the arm folds down to the ammo on the pack for a second, then comes back.
+  reloads 75 1
   burns flash gmuz volley AR23_LIBERATOR
   suit 9 3 MG206_HEAVY_MACHINE_GUN
   suit_hides
