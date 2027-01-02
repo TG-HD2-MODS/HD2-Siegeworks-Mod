@@ -89,8 +89,8 @@ hurt ac30_hurt 202 0.9
 round ac30 115
   damage @ac30_hurt
 
-# The plasma arm's beam: the Illuminate Harvester's eye beam, at half its damage (1400 would outclass everything).
-hurt plasma_beam_hurt 534 0.5
+# The plasma arm's beam: the Illuminate Harvester's eye beam, at the damage the Harvester does.
+hurt plasma_beam_hurt 534 1
 beam plasma_beam 12
   own_row
   damage @plasma_beam_hurt
@@ -175,14 +175,8 @@ call howitzer_mech_call EXO45_PATRIOT
   drops @howitzer_mech @cargo_dropship
 
 hurt flame_hurt 14 0.5
-hurt hot_flame_hurt 14 0.65
 round flame 337
   damage @flame_hurt
-  set ProjectileSettings.pellet_count 6
-  set ProjectileSettings.spawn_effect 0
-  set ProjectileSettings.flight_effect 0
-round hot_flame 337
-  damage @hot_flame_hurt
   set ProjectileSettings.pellet_count 6
   set ProjectileSettings.spawn_effect 0
   set ProjectileSettings.flight_effect 0
@@ -303,32 +297,14 @@ call minigun_mech_call EXO45_PATRIOT
   drops @minigun_mech @cargo_dropship
 
 # The furnace. Burning fuel pellets fly inside its nozzle and 15 m flame effects, with the FLAM-40 loop sound. Past half heat they burn harder, and a full boiler locks.
-part flame_arm 0xE5F64DCC3BFE9DD1
+part flame_arm 0x39AB99895147A3BF
   named "F-155"
   title "Fuel Thrower"
-  set ProjectileWeapon.projectile @flame
-  set ProjectileWeapon.fire_rate.0 360
-  set ProjectileWeapon.fire_rate.1 360
-  set ProjectileWeapon.fire_rate.2 360
-  set ProjectileWeapon.fire_loop_start_audio_event 1881104745
-  set ProjectileWeapon.fire_loop_stop_audio_event 548193405
-  set ProjectileWeapon.fire_single_audio_event 0
-  set ProjectileWeapon.muzzle_flash 0
-  set ProjectileWeapon.casing_effect 0
-  set ProjectileWeapon.casing_audio_event 0
-  set ProjectileWeapon.casing_impact_type 0
-  set ProjectileWeapon.shockwave_type 0
-  heat 72 7 "BOILER" - 5 @hot_flame 0.5
-  # A wide sideways spray, as a Spray&Pray has: for crowds. The streams of fire fan out with it.
-  set WeaponData.horizontal_spread 260
-  set WeaponData.vertical_spread 35
-  burns 0xA252B7821AAB37D7 muzzle2 fires
-  burns 0xA252B7821AAB37D7 fire_a fires
-  burns 0xA252B7821AAB37D7 fire_b fires
-  burns 0xA252B7821AAB37D7 fire_c fires
-  burns 0xA252B7821AAB37D7 fire_d fires
-  burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
+  # The FLAM-40 Flamethrower, with its stream, sound, damage and fires, on the left arm's mount. (The walker's and the sentry's are premium.)
+  aims_as 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 480
+  heat 72 7 "BOILER" - 5
+  burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
 part plasma_arm LAS98_LASER_CANNON
   named "PL-9"
   title "Plasma Cannon"
@@ -337,12 +313,14 @@ part plasma_arm LAS98_LASER_CANNON
   beam_from muzzle2
   bare
   set WeaponHeat.heat_per_shot 0
-  # A trace of heat, so the charging glow goes out once the beam is on (too little ever to overheat).
+  # A trace of heat, so the charging glow goes out once the beam is on (too little ever to overheat by that).
   set WeaponHeat.heat_per_second 0.001
   set WeaponHeat.charge_gain_per_second 50
   burns 0xE611136B76052D87 muzzle2 charging
+  # Held four seconds the arm overheats, the beam dies away and it cools for three.
+  builds 4 1 "PLASMA" - 3
 part flame_mech EXO45_PATRIOT_EXOSUIT
-  view 3 1 1.15
+  view 4 2 1.15 1.6
   named "EXO-66"
   title "Furnace Exosuit"
   about "One arm throws burning fuel, the other fires plasma."
@@ -350,8 +328,10 @@ part flame_mech EXO45_PATRIOT_EXOSUIT
   mount 1 @plasma_arm
   scale Health.health 1.1
 call flame_mech_call EXO45_PATRIOT
+  # The FLAM-40: its package holds the stream and the sound of the fuel arm.
+  needs 0x5563504D
   title "Furnace Exosuit"
-  about "A walking furnace. The left arm throws a wide spray of burning fuel for crowds, and the right one burns a steady Harvester beam into whatever needs to die first. Past half heat the fuel burns harder, and a full boiler locks for five seconds to cool."
+  about "A walking furnace. The left arm is a flamethrower for crowds, and the right one burns a Harvester beam into whatever needs to die first. A full boiler locks the flames for five seconds, and an overheated plasma arm cools for three."
   code LUDDRR
   cooldown 540
   uses 2
@@ -936,7 +916,7 @@ part shield_wall FX12_SHIELD_GENERATOR_RELAY
   set Shield.radius 0.3
   set HellpodPayload.lifetime 180
   hide_base
-  wears content/fac_helldivers/hellpod/expandable_cover/expandable_cover ground 0 0 0 0 1.4
+  wears content/fac_helldivers/hellpod/expandable_cover/expandable_cover ground 0 0 0 0 1.4 package_deploy left_expand=1 right_expand=1
   wears content/fac_helldivers/equipment/attachment/magazine/grenade_launcher_ammo_box ground -1.8 -1 0.15 180 2.8
   wears content/fac_helldivers/equipment/attachment/magazine/grenade_launcher_ammo_box ground 1.8 -1 0.15 180 2.8
   feeds 3 20 0.5 6

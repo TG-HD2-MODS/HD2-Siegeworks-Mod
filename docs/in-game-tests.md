@@ -36,11 +36,12 @@ New in Siegeworks Framework Pre-Release Build 13 and Siegeworks Pre-Release Buil
 - Its jump, on the Jump Pack's own key: clearly lower than the usual Jump Pack, and the flames leave the suit's own nozzles.
 - Its shoulder gun: up once the suit is closed, bursts of four at enemies within 35 metres by itself, with a flash and a sound. It folds down for a jump and while prone. `SHOULDER GUN 240` counts down.
 - Bulwark, Siege Tank, Hailstorm, Land Fortress (H) and the Heavy Mortar: every shot of the salvo leaves a barrel with a flash, and uses up a round of the gun.
-- Furnace: a stream of fire, from the arm.
-- Shield Wall: calling it must not crash. The wall is the game's own cover at 1.4 times the size and appears about a second after the pod lands. Can you walk right up to it without invisible walls, does it stop bullets where you see it, and do the two ammo boxes show and hand out ammo?
+- Furnace: a flamethrower stream from the left arm (the FLAM-40 on the arm): does it come out of the nozzle, sound right, hurt, and set enemies and ground on fire? Does it keep firing after the first 100 fuel?
+- Shield Wall: calling it must not crash. The wall is the game's own cover at 1.4 times the size; does it unfold about a second after the pod lands, and how wide? Can you walk right up to it without invisible walls, does it stop bullets where you see it, and do the two ammo boxes show and hand out ammo?
 - Shield Wall: does the wall stay past ten seconds? In one Build 20 test its hidden relay was gone after ten.
-- Furnace left arm: a wide fan of flames with no bullets or tracers flying out of it, reaching as far as the game's own default, and hurting what the flames touch.
-- Furnace right arm: holding fire, does a Harvester beam leave the muzzle and follow the aim, with a glow before it? Is the beam visible on a mission without Illuminate?
+- Furnace left arm: after about 7 s of fire the BOILER locks for 5 s. Then it fires again.
+- Furnace right arm: a Harvester beam at the Harvester's damage. Held about 4 s, the PLASMA gauge fills, the beam dies away and is locked for 3 s. Does the beam ever vanish before the gauge is full?
+- Furnace camera: the mech sits lower left and clear of the aim circle; does the beam still hit where the circle points?
 - In co-op: is the suit on a teammate closed on your screen too?
 
 New in Siegeworks Framework Pre-Release Build 12 and Siegeworks Pre-Release Build 14:
