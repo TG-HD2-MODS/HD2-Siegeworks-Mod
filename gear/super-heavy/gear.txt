@@ -337,7 +337,8 @@ part plasma_arm LAS98_LASER_CANNON
   beam_from muzzle2
   bare
   set WeaponHeat.heat_per_shot 0
-  set WeaponHeat.heat_per_second 0
+  # A trace of heat, so the charging glow goes out once the beam is on (too little ever to overheat).
+  set WeaponHeat.heat_per_second 0.001
   set WeaponHeat.charge_gain_per_second 50
   burns 0xE611136B76052D87 muzzle2 charging
 part flame_mech EXO45_PATRIOT_EXOSUIT
