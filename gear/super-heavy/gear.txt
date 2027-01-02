@@ -1037,34 +1037,48 @@ part siege_plates LIFT850_JUMP_PACK
   armor 0.67
   slow 0.88
   watch gyaw gpitch gmuz @shoulder_round 660 50 180 300 worn burst 10 0.5
+  # The gun arm lies beside the shoulder at rest and swings up to fire.
+  folds garm1 -171.5
+  folds garm2 93.5
+  folds gpitch 180
   burns flash gmuz volley AR23_LIBERATOR
-  suit 2.5 1.2 MG206_HEAVY_MACHINE_GUN
+  suit 6 3 MG206_HEAVY_MACHINE_GUN
   suit_hides
-  suit_piece back 0 chest
-  suit_piece collar 1 chest
-  suit_piece chest 2 chest
-  suit_piece shoulder_r 2 r_shoulder
-  suit_piece shoulder_l 2 l_shoulder
-  suit_piece belly 3 spine1
-  suit_piece arm_r 3 r_shoulder
-  suit_piece arm_l 3 l_shoulder
-  suit_piece hips 4 boss
-  suit_piece forearm_r 4 r_elbow
-  suit_piece forearm_l 4 l_elbow
-  suit_piece thigh_r 5 r_thigh
-  suit_piece thigh_l 5 l_thigh
-  suit_piece hand_r 5 r_hand
-  suit_piece hand_l 5 l_hand
+  suit_wraps
+  suit_piece boot_r_back 0 r_foot
+  suit_piece boot_l_back 0 l_foot
+  suit_piece boot_r_front 1 r_foot
+  suit_piece boot_l_front 1 l_foot
+  suit_piece shin_r_back 2 r_knee
+  suit_piece shin_l_back 2 l_knee
+  suit_piece shin_r_front 3 r_knee
+  suit_piece shin_l_front 3 l_knee
+  suit_piece thigh_r_back 4 r_thigh
+  suit_piece thigh_l_back 4 l_thigh
+  suit_piece thigh_r_front 5 r_thigh
+  suit_piece thigh_l_front 5 l_thigh
   suit_piece knee_r 6 r_knee
   suit_piece knee_l 6 l_knee
-  suit_piece shin_r 7 r_knee
-  suit_piece shin_l 7 l_knee
-  suit_piece calf_r 7 r_knee
-  suit_piece calf_l 7 l_knee
-  suit_piece boot_r 8 r_foot
-  suit_piece boot_l 8 l_foot
-  suit_piece helmet 9 head
-  suit_piece face 10 head
+  suit_piece hips_back 7 boss
+  suit_piece hips_front 8 boss
+  suit_piece belly_back 9 spine1
+  suit_piece belly_front 10 spine1
+  suit_piece chest_back 11 chest
+  suit_piece chest_front 12 chest
+  suit_piece arm_r_back 13 r_shoulder
+  suit_piece arm_l_back 13 l_shoulder
+  suit_piece arm_r_front 14 r_shoulder
+  suit_piece arm_l_front 14 l_shoulder
+  suit_piece shoulder_r 15 r_shoulder
+  suit_piece shoulder_l 15 l_shoulder
+  suit_piece forearm_r_back 16 r_elbow
+  suit_piece forearm_l_back 16 l_elbow
+  suit_piece forearm_r_front 17 r_elbow
+  suit_piece forearm_l_front 17 l_elbow
+  suit_piece collar_back 19 chest
+  suit_piece collar_front 20 chest
+  suit_piece helmet_back 21 head
+  suit_piece helmet_front 22 head
 part siege_plates_rack 0x61353DF120F27732
   set HellpodRack.slot0_item @siege_plates
   set HellpodRack.slot1_item @siege_plates
