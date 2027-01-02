@@ -1,6 +1,6 @@
 # Siegeworks
 
-Pre-Release Build 24. Called Super Heavy Gear until Build 15.
+Pre-Release Build 25. Called Super Heavy Gear until Build 15.
 
 Mechs, tanks, support weapons, emplacements, guns, grenades and strikes that hit harder than normal gear, and pay for it by being slow, heavy or short on ammo.
 

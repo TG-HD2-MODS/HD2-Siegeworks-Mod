@@ -8,6 +8,13 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
+New in Siegeworks Framework Pre-Release Build 23 and Siegeworks Pre-Release Build 25:
+
+- Siege Plates: do bevels, bolts and scratches now show like in the pictures? Stand still in daylight.
+- Siege Plates: is there still clipping (gun arm and helmet, arms and chest, legs when running)? Does the red shoulder lamp still show through? Does the pack sit tight on your back with the armor on, with the jet flames at its nozzles?
+- Furnace, left arm: the flame sweeps flat, not up and down. Do enemies in front of it catch fire?
+- Furnace, right arm: does the beam end where the crosshair is, near and far?
+
 New in Siegeworks Framework Pre-Release Build 22 and Siegeworks Pre-Release Build 24:
 
 - Siege Plates: it now has its own full textures. Do the plates show wear and yellow paint, and do rivets and grooves look raised or sunk the right way? Is it too bright or too dark?
