@@ -337,8 +337,8 @@ part plasma_arm LAS98_LASER_CANNON
   burns 0xE611136B76052D87 muzzle2 charging
   # Held six seconds the arm overheats, the beam dies away and it cools for three.
   builds 6 1 "PLASMA" - 3
-  # The Harvester's beam dies away by itself after four seconds, so it is started afresh before then.
-  beam_lasts 3.5
+  # The Harvester's beam thins after three seconds and is gone after four, so it is started afresh at three.
+  beam_lasts 3
 part flame_mech EXO45_PATRIOT_EXOSUIT
   view 4 2 1.15 1.6
   named "EXO-66"
