@@ -8,6 +8,12 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
+New in Siegeworks Framework Pre-Release Build 22 and Siegeworks Pre-Release Build 24:
+
+- Siege Plates: it now has its own full textures. Do the plates show wear and yellow paint, and do rivets and grooves look raised or sunk the right way? Is it too bright or too dark?
+- Siege Plates: the pack starts bulky and shrinks as the plates slide out over you.
+- Furnace, left arm: is the wide triangle of flame back, with burning?
+
 New in Siegeworks Framework Pre-Release Build 21 and Siegeworks Pre-Release Build 23:
 
 - Siege Plates: does the shoulder gun aim while you stand and run, not only prone?

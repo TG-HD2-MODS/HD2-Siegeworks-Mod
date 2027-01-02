@@ -77,6 +77,7 @@ Written already, but the most likely to need another try:
 - ○ Mechs: do the arms swap, does the jump mech leave the ground and land, does the howitzer brace
 - ○ Tanks: do two shells side by side look like two cannons
 - ○ Heavy dropship, shield wall, sticking bombs
+- Shield Wall: parked for now. It stays in the build as it is; no more work on it until later.
 - ○ A "Super Heavy Ordnance" warbond page once there is enough to fill it
 
 ### 4. Release ○
