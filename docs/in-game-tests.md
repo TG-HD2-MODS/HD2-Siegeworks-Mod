@@ -8,6 +8,14 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
+New in Siegeworks Framework Pre-Release Build 24 and Siegeworks Pre-Release Build 26:
+
+- Siege Plates: is it as sharp in third person as the pictures? Is the slimmer shape right?
+- Siege Plates: the gun is on your left shoulder. Lean, dive and look around with no enemy near: does it stay level?
+- Siege Plates: with a rifle, does it still go into your chest? Does aiming, reloading and your left hand on the gun still look right?
+- Siege Plates: do the red shoulder lamp or the dark gaps behind knee and thigh still show?
+- Furnace, left arm: how fast do enemies die in the flame now? It should feel like the Cremator.
+
 New in Siegeworks Framework Pre-Release Build 23 and Siegeworks Pre-Release Build 25:
 
 - Siege Plates: do bevels, bolts and scratches now show like in the pictures? Stand still in daylight.
