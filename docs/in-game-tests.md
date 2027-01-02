@@ -8,6 +8,13 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
+New in Siegeworks Framework Pre-Release Build 21 and Siegeworks Pre-Release Build 23:
+
+- Siege Plates: does the shoulder gun aim while you stand and run, not only prone?
+- Furnace, left arm (left click): does a flame come out, and does it set things on fire?
+- Furnace, right arm (right click): only this arm should glow. Fire until it overheats: it should cool by itself, with no reload prompt.
+- Shield Wall: no golden dome and no sparks, and it should stand up to rifle fire.
+
 New in Siegeworks Framework Pre-Release Build 17 and Siegeworks Pre-Release Build 19:
 
 - Siege Plates: armor rebuilt from the game's own heavy armor parts. Does your worn armor show through anywhere, also with arms raised and crouched? Is the steel too dark or too bright?

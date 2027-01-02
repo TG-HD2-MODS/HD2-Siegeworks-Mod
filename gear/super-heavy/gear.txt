@@ -315,7 +315,7 @@ part plasma_arm LAS98_LASER_CANNON
   beam_from muzzle2
   bare
   set WeaponHeat.heat_per_shot 0
-  # A trace of heat, so the charging glow goes out once the beam is on (too little ever to overheat by that).
+  # A trace of heat, so the framework can tell that the beam is on (too little ever to overheat by that).
   set WeaponHeat.heat_per_second 0.001
   set WeaponHeat.charge_gain_per_second 50
   burns 0xE611136B76052D87 muzzle2 charging
@@ -915,7 +915,12 @@ call big_shield_call FX12_SHIELD_GENERATOR_RELAY
 part shield_wall FX12_SHIELD_GENERATOR_RELAY
   named "FX-W3"
   title "Shield Wall"
-  set Shield.radius 0.3
+  set Shield.radius 0.05
+  # The relay's sparks hang on this joint of its own model, so it is sent underground.
+  sinks fx_socket
+  # The relay inside takes the hits, so it is as tough as a wall: it stands up to rifle fire for its three minutes.
+  set Health.health 20000
+  set Health.armor_118 4
   set HellpodPayload.lifetime 180
   hide_base
   wears content/fac_helldivers/hellpod/expandable_cover/expandable_cover ground 0 0 0 0 1.4 package_deploy left_expand=1 right_expand=1
