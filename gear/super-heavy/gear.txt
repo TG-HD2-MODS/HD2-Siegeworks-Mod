@@ -304,14 +304,15 @@ part flame_arm 0x39AB99895147A3BF
   aims_as 0xE5F64DCC3BFE9DD1
   set WeaponMagazine.capacity 480
   heat 72 7 "BOILER" - 5
-  # The nozzle sweeps from side to side while it fires, so the one stream covers a wide fan.
-  sways muzzle2 z 22 2.5
-  # And five plumes of fire stand fanned out while fuel leaves the tank, so the spray reads as one wide triangle.
-  burns 0xA252B7821AAB37D7 muzzle2 fires
+  # Four plumes of fire stand fanned out, flat, while fuel leaves the tank: one wide triangle. The nozzle sweeps inside it.
+  # (This arm's x axis is the one that points up.)
+  sways muzzle2 x 12 3
   burns 0xA252B7821AAB37D7 fire_a fires
   burns 0xA252B7821AAB37D7 fire_b fires
   burns 0xA252B7821AAB37D7 fire_c fires
   burns 0xA252B7821AAB37D7 fire_d fires
+  # The stream of a flamethrower on a mech burns the ground but nobody standing in it, so the framework sets them alight.
+  sears muzzle2 18 20 40
   burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
 part plasma_arm LAS98_LASER_CANNON
   named "PL-9"
