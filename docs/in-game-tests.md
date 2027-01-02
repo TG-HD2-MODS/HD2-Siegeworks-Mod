@@ -8,6 +8,13 @@ In notes from before 2027, "Siegeworks Build N" means the framework, and this mo
 
 With Siegeworks Framework and Siegeworks. No ship is needed.
 
+New in Siegeworks Framework Pre-Release Build 25 and Siegeworks Pre-Release Build 27:
+
+- Siege Plates: with the suit closed, is your own armor and helmet gone, with your cape and hands still there?
+- Siege Plates: lean and dive. Does the gun arm bend to keep the gun steady, without cutting into your helmet or pack?
+- Siege Plates: after 75 rounds, does the arm fold down to the pack and come back?
+- Furnace: how fast do enemies die in the flame now? Is the laser stronger, and does it fire about 6 seconds?
+
 New in Siegeworks Framework Pre-Release Build 24 and Siegeworks Pre-Release Build 26:
 
 - Siege Plates: is it as sharp in third person as the pictures? Is the slimmer shape right?
