@@ -89,8 +89,8 @@ hurt ac30_hurt 202 0.9
 round ac30 115
   damage @ac30_hurt
 
-# The plasma arm's beam: the Illuminate Harvester's eye beam, at 1.3 times the damage the Harvester does.
-hurt plasma_beam_hurt 534 1.3
+# The plasma arm's beam: the Illuminate Harvester's eye beam, at 1.625 times the damage the Harvester does.
+hurt plasma_beam_hurt 534 1.625
 beam plasma_beam 12
   own_row
   damage @plasma_beam_hurt
@@ -337,6 +337,8 @@ part plasma_arm LAS98_LASER_CANNON
   burns 0xE611136B76052D87 muzzle2 charging
   # Held six seconds the arm overheats, the beam dies away and it cools for three.
   builds 6 1 "PLASMA" - 3
+  # The Harvester's beam dies away by itself after four seconds, so it is started afresh before then.
+  beam_lasts 3.5
 part flame_mech EXO45_PATRIOT_EXOSUIT
   view 4 2 1.15 1.6
   named "EXO-66"
