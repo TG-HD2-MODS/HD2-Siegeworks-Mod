@@ -21,6 +21,11 @@ New in Siegeworks Framework Pre-Release Build 25 and Siegeworks Pre-Release Buil
 - Siege Plates: after 75 rounds, does the arm fold down to the pack and come back?
 - Furnace: how fast do enemies die in the flame now? Is the laser stronger, and does it fire about 6 seconds?
 
+New in Siegeworks Framework Pre-Release Build 27 and Siegeworks Pre-Release Build 29:
+
+- Siege Plates: do you hear the shoulder gun fire?
+- Siege Plates: fly with the jump pack and dive. Does the gun stay with your body, without going into it?
+
 New in Siegeworks Framework Pre-Release Build 24 and Siegeworks Pre-Release Build 26:
 
 - Siege Plates: is it as sharp in third person as the pictures? Is the slimmer shape right?
