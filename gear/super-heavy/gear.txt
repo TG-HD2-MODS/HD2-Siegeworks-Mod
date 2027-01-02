@@ -313,8 +313,8 @@ hurt flame_patch_hurt 266 0.3
 blast flame_patch_blast 63
   damage @flame_patch_hurt
   radius 1.2 2 2
+# Its fires burn the squad as the Cremator's do.
 strike flame_patch
-  spares
   stage 0 point 0 0 1 0 blast @flame_patch_blast
 part flame_arm 0x39AB99895147A3BF
   named "F-155"
