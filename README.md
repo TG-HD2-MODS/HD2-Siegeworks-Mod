@@ -21,8 +21,8 @@ These are concept models. They are being rebuilt at finished quality.
 
 | Part | What it is | Status |
 |---|---|---|
-| [Siegeworks Framework](https://github.com/TG-HD2-MODS/HD2-Siegeworks-Framework) | Runs heavy gear from text files: arms that swap weapons, jump jets, timed strikes, bombs that stick, solid walls, extra seats, weapons with their own model and moving parts | Pre-Release Build 26. Build 25 ran in the game |
-| [Siegeworks](gear/super-heavy/README.md) | The mechs, tanks, guns, grenades and strikes | Pre-Release Build 28. Build 27 ran in the game |
+| [Siegeworks Framework](https://github.com/TG-HD2-MODS/HD2-Siegeworks-Framework) | Runs heavy gear from text files: arms that swap weapons, jump jets, timed strikes, bombs that stick, solid walls, extra seats, weapons with their own model and moving parts | Pre-Release Build 27. Build 26 ran in the game |
+| [Siegeworks](gear/super-heavy/README.md) | The mechs, tanks, guns, grenades and strikes | Pre-Release Build 29. Build 28 ran in the game |
 | [Siege Burner](gear/siege-burner/README.md) | One strike with a 60 m deadly radius, as an add-on | Pre-Release Build 1, not run in game |
 
 Siegeworks and Siege Burner **require** Siegeworks Framework. Everything targets HellForge 0.6.0-nightly.20261221 (SDK 23, game build 25480438). In co-op everyone needs the same mods.

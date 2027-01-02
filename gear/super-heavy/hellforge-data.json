@@ -28,6 +28,7 @@
       "package": "tg/super_heavy_gear/mission_resources",
       "load": "session",
       "resources": [
+        {"type": "particles", "copy": "0xEB2FDA73B05495F7", "name": "tg/super_heavy_gear/harvester_long", "replace": [{"from": "0x4090000040900000", "to": "0x40E0000040E00000", "at": ["0x2B54"]}, {"from": "0x4060000040500000", "to": "0x40D6666640D00000", "at": ["0x4514"]}]},
         {
           "type": "particles",
           "include": [

@@ -92,6 +92,8 @@ round ac30 115
 # The plasma arm's beam: the Illuminate Harvester's eye beam, at 1.625 times the damage the Harvester does.
 hurt plasma_beam_hurt 534 1.625
 beam plasma_beam 12
+  # The Harvester's beam effect is gone after four seconds; ours is a copy that lasts past the six of a burn.
+  lasting 0xEB2FDA73B05495F7 tg/super_heavy_gear/harvester_long
   own_row
   damage @plasma_beam_hurt
 
@@ -306,6 +308,14 @@ round sear 7
   set ProjectileSettings.pellet_count 1
   set ProjectileSettings.spawn_effect 0
   set ProjectileSettings.flight_effect 0
+# What the Furnace's flame leaves on the ground.
+hurt flame_patch_hurt 266 0.3
+blast flame_patch_blast 63
+  damage @flame_patch_hurt
+  radius 1.2 2 2
+strike flame_patch
+  spares
+  stage 0 point 0 0 1 0 blast @flame_patch_blast
 part flame_arm 0x39AB99895147A3BF
   named "F-155"
   title "Fuel Thrower"
@@ -322,6 +332,8 @@ part flame_arm 0x39AB99895147A3BF
   burns 0xA252B7821AAB37D7 fire_d fires
   # The stream of a flamethrower on a mech burns the ground but nobody standing in it, so the framework sets them alight.
   sears muzzle2 18 20 40 @sear
+  # And leaves fires on the ground all along the stream, as the Cremator does.
+  scorches 0.3 @flame_patch
   burns 0xB9C8818A8663B7E0 - vent 0xE5F64DCC3BFE9DD1
 part plasma_arm LAS98_LASER_CANNON
   named "PL-9"

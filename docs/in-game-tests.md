@@ -23,6 +23,9 @@ New in Siegeworks Framework Pre-Release Build 25 and Siegeworks Pre-Release Buil
 
 New in Siegeworks Framework Pre-Release Build 27 and Siegeworks Pre-Release Build 29:
 
+- Furnace, right arm: does the beam stay for the whole burn, with no restart?
+- Furnace, left arm: does the ground burn along the stream, about as much as under a Cremator?
+- Siege Plates: do the little arms push the armor on, and is the darker color right?
 - Siege Plates: do you hear the shoulder gun fire?
 - Siege Plates: fly with the jump pack and dive. Does the gun stay with your body, without going into it?
 
